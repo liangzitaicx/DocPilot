@@ -202,8 +202,8 @@ public class ChatStreamController {
             sendEvent(emitter, "citations", citations);
             int latencyMs = (int) elapsedMillis(startNanos);
             String finalAnswer = validation.cleanedAnswer();
-            // 识别模型自身触发的强约束拒答，确保 done 事件与审计日志一致，且绝不把拒答结果误写入热点缓存。
-            boolean llmRefused = finalAnswer.contains(PromptBuilder.REFUSAL_MESSAGE);
+            // 仅匹配开头是否为拒答文案：不能用 contains，否则完整回答末尾附带免责声明时会被误判为拒答并阻止写入缓存。
+            boolean llmRefused = isRefusalAnswer(finalAnswer);
             sendEvent(emitter, "done", new DonePayload(
                     latencyMs, validation.invalidRemovedCount(), validation.unverifiedTokens(), llmRefused));
             chatCacheService.putIfEligible(
@@ -231,6 +231,19 @@ public class ChatStreamController {
             // 统一异步兜底：即使客户端提前断开，尝试发送错误事件或 completeWithError 也不能抛出二次异常。
             sendErrorAndComplete(emitter, ex);
         }
+    }
+
+    /**
+     * 判断模型回答是否为拒答：仅当去首尾空白后以标准拒答文案开头时才视为拒答。
+     *
+     * @param answer 模型最终回答文本，可为空
+     * @return 为标准拒答时返回 {@code true}，其余情况返回 {@code false}
+     */
+    static boolean isRefusalAnswer(String answer) {
+        if (answer == null || answer.isBlank()) {
+            return false;
+        }
+        return answer.trim().startsWith(PromptBuilder.REFUSAL_MESSAGE);
     }
 
     /**

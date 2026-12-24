@@ -1,0 +1,38 @@
+# 生产环境配置（通过 SPRING_PROFILES_ACTIVE=prod 启用）
+# 数据库、JWT、LLM、Embedding 等敏感配置不内置默认值，未注入时启动失败（Fail-Fast）；
+# MinIO 凭据仅在 DOCPILOT_STORAGE_TYPE=minio（默认）时校验；显式切换为 local 模式时无需提供 MinIO 环境变量。
+# 同时配合 DevDataInitializer 上的 @Profile("!prod") 自动禁止创建默认测试账号。
+spring:
+  datasource:
+    url: ${DOCPILOT_DB_URL}
+    username: ${DOCPILOT_DB_USER}
+    password: ${DOCPILOT_DB_PASSWORD}
+  rabbitmq:
+    host: ${DOCPILOT_MQ_HOST}
+    port: ${DOCPILOT_MQ_PORT:5672}
+    username: ${DOCPILOT_MQ_USER}
+    password: ${DOCPILOT_MQ_PASSWORD}
+  data:
+    redis:
+      host: ${DOCPILOT_REDIS_HOST}
+      port: ${DOCPILOT_REDIS_PORT:6379}
+
+docpilot:
+  bootstrap:
+    admin-username: ${DOCPILOT_INIT_ADMIN_USERNAME:admin}
+    admin-password: ${DOCPILOT_INIT_ADMIN_PASSWORD:}
+    admin-dept-name: ${DOCPILOT_INIT_ADMIN_DEPT:研发部}
+  storage:
+    type: ${DOCPILOT_STORAGE_TYPE:minio}
+    minio:
+      endpoint: ${DOCPILOT_MINIO_ENDPOINT:http://localhost:9000}
+      # 不在生产配置中内置 MinIO 默认凭据；仅启用 minio 存储时才要求注入以下环境变量。
+      access-key: ${DOCPILOT_MINIO_ACCESS_KEY:}
+      secret-key: ${DOCPILOT_MINIO_SECRET_KEY:}
+      bucket: ${DOCPILOT_MINIO_BUCKET:docpilot}
+  jwt:
+    secret: ${DOCPILOT_JWT_SECRET}
+  llm:
+    api-key: ${DOCPILOT_LLM_API_KEY}
+  embedding:
+    api-key: ${DOCPILOT_EMBED_API_KEY}

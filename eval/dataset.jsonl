@@ -1,0 +1,61 @@
+{"id":"q-001","type":"semantic","question":"客户下单后一直没付款，订单中心多久会关闭订单并释放已经锁定的库存？","expected_doc_titles":["01-订单中心设计.md"],"should_refuse":false}
+{"id":"q-002","type":"semantic","question":"付款成功后如果履约系统当时短暂不可用，订单中心靠什么机制保证通知最终送达？","expected_doc_titles":["01-订单中心设计.md"],"should_refuse":false}
+{"id":"q-003","type":"semantic","question":"一笔六千元的订单通常会被路由到哪个支付渠道？","expected_doc_titles":["02-支付网关规范.md"],"should_refuse":false}
+{"id":"q-004","type":"semantic","question":"支付渠道短暂繁忙并返回限流或服务端错误时，支付网关会按什么节奏重试？","expected_doc_titles":["02-支付网关规范.md"],"should_refuse":false}
+{"id":"q-005","type":"semantic","question":"上传资料体积过大时系统会报哪个错误码，通常应该检查哪项配置？","expected_doc_titles":["03-错误码手册.md"],"should_refuse":false}
+{"id":"q-006","type":"semantic","question":"登录令牌失效后调用方应该怎么处理，这类鉴权错误会自动重试吗？","expected_doc_titles":["03-错误码手册.md"],"should_refuse":false}
+{"id":"q-007","type":"semantic","question":"为什么数据库写入还没有最终成功时不能提前投递摄取消息？","expected_doc_titles":["04-RabbitMQ接入规范.md"],"should_refuse":false}
+{"id":"q-008","type":"semantic","question":"文档摄取遇到不可恢复错误时，消息最终会被怎么处理？","expected_doc_titles":["04-RabbitMQ接入规范.md"],"should_refuse":false}
+{"id":"q-009","type":"semantic","question":"知识库重新索引后，旧的问答缓存靠什么机制失效，为什么不用批量扫描删除？","expected_doc_titles":["05-Redis缓存规范.md"],"should_refuse":false}
+{"id":"q-010","type":"semantic","question":"一条回答相似度不高且含有未核实数字，系统会把它写入热点问答缓存吗？","expected_doc_titles":["05-Redis缓存规范.md"],"should_refuse":false}
+{"id":"q-011","type":"semantic","question":"容器编排启动后，如何确认应用和依赖服务已经真正就绪？","expected_doc_titles":["06-Docker部署指南.md"],"should_refuse":false}
+{"id":"q-012","type":"semantic","question":"怎样避免重建应用容器时把用户上传的原始文档弄丢？","expected_doc_titles":["06-Docker部署指南.md"],"should_refuse":false}
+{"id":"q-013","type":"semantic","question":"普通员工能否访问其他部门的部门可见知识库？系统在哪一层做隔离？","expected_doc_titles":["07-权限与安全规范.md"],"should_refuse":false}
+{"id":"q-014","type":"semantic","question":"如果审计数据库临时不可用，用户已经完成的问答结果会不会失败？","expected_doc_titles":["07-权限与安全规范.md"],"should_refuse":false}
+{"id":"q-015","type":"semantic","question":"生产灰度期间发现错误率异常升高，值班人员应该怎么处理？","expected_doc_titles":["08-发版与回滚流程.md"],"should_refuse":false}
+{"id":"q-016","type":"semantic","question":"数据库变更为什么要求新增字段可空或有默认值，应用回滚时会回退迁移脚本吗？","expected_doc_titles":["08-发版与回滚流程.md"],"should_refuse":false}
+{"id":"q-017","type":"semantic","question":"线上大面积问答失败时，值班人员应该按照什么顺序定位问题？","expected_doc_titles":["09-告警与排障手册.md"],"should_refuse":false}
+{"id":"q-018","type":"semantic","question":"遇到供应商限流错误时，排障手册建议先确认什么，再按什么间隔重试？","expected_doc_titles":["09-告警与排障手册.md"],"should_refuse":false}
+{"id":"q-019","type":"semantic","question":"研发同学出差住酒店每晚最多能报销多少？","expected_doc_titles":["10-研发报销与考勤制度.md"],"should_refuse":false}
+{"id":"q-020","type":"semantic","question":"早上最晚几点到岗仍属于公司的弹性考勤范围？","expected_doc_titles":["10-研发报销与考勤制度.md"],"should_refuse":false}
+{"id":"q-021","type":"exact","question":"订单号 ORD- 后面的日期和序列号各有多少位？","expected_doc_titles":["01-订单中心设计.md"],"should_refuse":false}
+{"id":"q-022","type":"exact","question":"支付网关统一支付接口的 HTTP 方法和路径是什么？","expected_doc_titles":["02-支付网关规范.md"],"should_refuse":false}
+{"id":"q-023","type":"exact","question":"错误码 40023 代表什么？","expected_doc_titles":["03-错误码手册.md"],"should_refuse":false}
+{"id":"q-024","type":"exact","question":"文档摄取主队列绑定的路由键是什么？","expected_doc_titles":["04-RabbitMQ接入规范.md"],"should_refuse":false}
+{"id":"q-025","type":"exact","question":"配置项 docpilot.rag.cache-min-similarity 的默认值是多少？","expected_doc_titles":["05-Redis缓存规范.md"],"should_refuse":false}
+{"id":"q-026","type":"exact","question":"容器健康检查的检测间隔和连续失败多少次判定 unhealthy？","expected_doc_titles":["06-Docker部署指南.md"],"should_refuse":false}
+{"id":"q-027","type":"exact","question":"JWT 签名密钥的 UTF-8 字节长度下限是多少？","expected_doc_titles":["07-权限与安全规范.md"],"should_refuse":false}
+{"id":"q-028","type":"exact","question":"生产发布灰度阶段先导入多少流量、观察多长时间？","expected_doc_titles":["08-发版与回滚流程.md"],"should_refuse":false}
+{"id":"q-029","type":"exact","question":"核心接口 5xx 比例超过多少且持续多久会触发 P1 告警？","expected_doc_titles":["09-告警与排障手册.md"],"should_refuse":false}
+{"id":"q-030","type":"exact","question":"单张出租车发票金额超过多少元需要项目负责人审批？","expected_doc_titles":["10-研发报销与考勤制度.md"],"should_refuse":false}
+{"id":"q-031","type":"trap","question":"公司班车每天早上几点从地铁站发车？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-032","type":"trap","question":"员工年度团建旅游的预算是多少元？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-033","type":"trap","question":"公司食堂每周三的固定菜单是什么？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-034","type":"trap","question":"员工宿舍申请一般需要排队多久？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-035","type":"trap","question":"公司停车场月卡如何办理，费用是多少？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-036","type":"trap","question":"公司年会节目报名截止到哪一天？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-037","type":"trap","question":"研发团队统一配发的机械键盘是什么品牌型号？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-038","type":"trap","question":"公司股票期权的行权价格是多少？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-039","type":"trap","question":"办公区绿植每周由哪家供应商负责养护？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-040","type":"trap","question":"新员工入职体检套餐包含哪些检查项目？","expected_doc_titles":[],"should_refuse":true}
+
+{"id":"q-041","type":"semantic","question":"DocPilot 平台主要解决通用大模型在企业内部场景下的哪些痛点？","expected_doc_titles":["11-DocPilot简介与技术栈.md"],"should_refuse":false}
+{"id":"q-042","type":"semantic","question":"DocPilot 的后端和前端分别使用了哪些核心技术栈？","expected_doc_titles":["11-DocPilot简介与技术栈.md"],"should_refuse":false}
+{"id":"q-043","type":"semantic","question":"DocPilot 接入向量模型和大语言模型分别使用什么客户端，是否依赖大型 AI 框架？","expected_doc_titles":["11-DocPilot简介与技术栈.md"],"should_refuse":false}
+{"id":"q-044","type":"semantic","question":"DocPilot 默认使用什么方式存储上传的原始文档，如何切换回本地磁盘？","expected_doc_titles":["12-DocPilot核心架构与存储设计.md"],"should_refuse":false}
+{"id":"q-045","type":"semantic","question":"在 DocPilot 的异步摄取流程中，为什么 Embedding 请求要放在数据库事务之外执行？","expected_doc_titles":["12-DocPilot核心架构与存储设计.md"],"should_refuse":false}
+{"id":"q-046","type":"semantic","question":"DocPilot 的热点问答缓存写入需要同时满足哪些准入条件？","expected_doc_titles":["12-DocPilot核心架构与存储设计.md"],"should_refuse":false}
+{"id":"q-047","type":"semantic","question":"当 Redis 暂时不可用时，DocPilot 的限流过滤器会怎么处理请求？","expected_doc_titles":["13-DocPilot错误码与限流规范.md"],"should_refuse":false}
+{"id":"q-048","type":"semantic","question":"在 DocPilot 中，删除一个仍关联用户或知识库的部门会发生什么？","expected_doc_titles":["13-DocPilot错误码与限流规范.md","14-DocPilot认证权限与部署指南.md"],"should_refuse":false}
+{"id":"q-049","type":"semantic","question":"管理员在 DocPilot 中禁用某个账号或重置密码后，该用户手里已签发的旧 JWT 会立刻失效吗？怎么实现的？","expected_doc_titles":["14-DocPilot认证权限与部署指南.md"],"should_refuse":false}
+{"id":"q-050","type":"semantic","question":"生产环境启动 DocPilot 时，如果数据库里没有任何管理员账号，怎么创建首个管理员？","expected_doc_titles":["14-DocPilot认证权限与部署指南.md"],"should_refuse":false}
+{"id":"q-051","type":"exact","question":"DocPilot 错误码 42900 和 40900 分别代表什么？","expected_doc_titles":["13-DocPilot错误码与限流规范.md"],"should_refuse":false}
+{"id":"q-052","type":"exact","question":"DocPilot 登录接口和问答接口的默认限流次数分别是每分钟多少次？","expected_doc_titles":["13-DocPilot错误码与限流规范.md"],"should_refuse":false}
+{"id":"q-053","type":"exact","question":"MinIO 的 API 端口、控制台端口和默认 Bucket 名称分别是什么？","expected_doc_titles":["12-DocPilot核心架构与存储设计.md"],"should_refuse":false}
+{"id":"q-054","type":"exact","question":"DocPilot 的检索拒答阈值和缓存准入阈值分别是多少？","expected_doc_titles":["12-DocPilot核心架构与存储设计.md"],"should_refuse":false}
+{"id":"q-055","type":"exact","question":"Redis 中 token_version 缓存的 TTL 是多久，禁用账号存入的哨兵值是什么？","expected_doc_titles":["14-DocPilot认证权限与部署指南.md"],"should_refuse":false}
+{"id":"q-056","type":"trap","question":"DocPilot 使用的是哪个版本的 LangChain 和 Spring AI 框架？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-057","type":"trap","question":"DocPilot 是否支持通过微信扫码或钉钉 SSO 一键登录？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-058","type":"trap","question":"DocPilot 的阿里云 OSS 静态 CDN 加速域名是什么？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-059","type":"trap","question":"DocPilot 内置的 OCR 引擎每天最多支持识别多少页扫描版 PDF？","expected_doc_titles":[],"should_refuse":true}
+{"id":"q-060","type":"trap","question":"DocPilot 的企业付费版每席位每月收费多少元？","expected_doc_titles":[],"should_refuse":true}

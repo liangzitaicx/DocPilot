@@ -1,0 +1,13 @@
+target/
+.idea/
+*.iml
+.env
+*.log
+data/
+web/node_modules/
+web/dist/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #app {
+    height: 100%;
+  }
+
+  body {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background-color: #F7F8FA;
+    color: #0F172A;
+  }
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+/* Markdown answer prose styling */
+.prose-chat {
+  font-size: 0.9375rem;
+  line-height: 1.72;
+  color: #1E293B;
+  word-break: break-word;
+}
+.prose-chat p {
+  margin-bottom: 0.75rem;
+}
+.prose-chat p:last-child {
+  margin-bottom: 0;
+}
+.prose-chat ul,
+.prose-chat ol {
+  margin: 0.5rem 0 0.75rem 1.25rem;
+}
+.prose-chat ul {
+  list-style-type: disc;
+}
+.prose-chat ol {
+  list-style-type: decimal;
+}
+.prose-chat li {
+  margin-bottom: 0.25rem;
+}
+.prose-chat h1,
+.prose-chat h2,
+.prose-chat h3 {
+  font-weight: 600;
+  color: #0F172A;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+.prose-chat h1 {
+  font-size: 1.125rem;
+}
+.prose-chat h2 {
+  font-size: 1.025rem;
+}
+.prose-chat h3 {
+  font-size: 0.95rem;
+}
+.prose-chat code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.84em;
+  background-color: #F1F5F9;
+  color: #334155;
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.25rem;
+}
+.prose-chat pre {
+  background-color: #0F172A;
+  color: #E2E8F0;
+  padding: 0.875rem 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+}
+.prose-chat pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+.prose-chat blockquote {
+  border-left: 3px solid #C7D2FE;
+  padding-left: 0.75rem;
+  color: #475569;
+  margin: 0.75rem 0;
+}
+.prose-chat table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+}
+.prose-chat th,
+.prose-chat td {
+  border: 1px solid #E5E7EB;
+  padding: 0.4rem 0.65rem;
+  text-align: left;
+}
+.prose-chat th {
+  background: #F8FAFC;
+  font-weight: 600;
+}
+
+.citation-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.25rem;
+  height: 1.2rem;
+  padding: 0 0.32rem;
+  margin: 0 0.12rem;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1;
+  color: #4F46E5;
+  background-color: #EEF2FF;
+  border: 1px solid #C7D2FE;
+  border-radius: 0.3rem;
+  vertical-align: 0.12em;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.citation-chip:hover {
+  background-color: #4F46E5;
+  color: #FFFFFF;
+  border-color: #4F46E5;
+}

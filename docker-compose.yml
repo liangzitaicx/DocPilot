@@ -1,0 +1,72 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: docpilot-postgres
+    environment:
+      POSTGRES_DB: ${DOCPILOT_DB_NAME:-docpilot}
+      POSTGRES_USER: ${DOCPILOT_DB_USER:-docpilot}
+      POSTGRES_PASSWORD: ${DOCPILOT_DB_PASSWORD:-docpilot123}
+    ports:
+      - "${DOCPILOT_DB_PORT:-5432}:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DOCPILOT_DB_USER:-docpilot} -d ${DOCPILOT_DB_NAME:-docpilot}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  rabbitmq:
+    image: rabbitmq:3.13-management-alpine
+    container_name: docpilot-rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_USER: ${DOCPILOT_MQ_USER:-docpilot}
+      RABBITMQ_DEFAULT_PASS: ${DOCPILOT_MQ_PASSWORD:-docpilot123}
+    ports:
+      - "${DOCPILOT_MQ_PORT:-5672}:5672"
+      - "${DOCPILOT_MQ_MGMT_PORT:-15672}:15672"
+    volumes:
+      - mq_data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: docpilot-redis
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "${DOCPILOT_REDIS_PORT:-6379}:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  minio:
+    image: minio/minio:latest
+    container_name: docpilot-minio
+    environment:
+      MINIO_ROOT_USER: ${DOCPILOT_MINIO_ACCESS_KEY:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${DOCPILOT_MINIO_SECRET_KEY:-minioadmin123}
+    ports:
+      - "${DOCPILOT_MINIO_API_PORT:-9000}:9000"
+      - "${DOCPILOT_MINIO_CONSOLE_PORT:-9001}:9001"
+    volumes:
+      - minio_data:/data
+    command: server /data --console-address ":9001"
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:9000/minio/health/live"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pg_data:
+  mq_data:
+  redis_data:
+  minio_data:

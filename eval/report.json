@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:08:01+00:00",
+  "generated_at": "2026-12-24T11:05:12+00:00",
   "base_url": "http://localhost:8080",
   "username": "editor_a",
   "dataset": {
@@ -12,156 +12,156 @@
     }
   },
   "knowledge_base": {
-    "id": 20,
-    "name": "docpilot-eval-05ea0825",
+    "id": 27,
+    "name": "docpilot-eval-e6a91d26",
     "requested_keep_kb": false
   },
   "documents": [
     {
-      "id": 52,
+      "id": 85,
       "title": "01-订单中心设计.md",
       "fileType": "MD",
       "fileSize": 1131,
       "status": "READY",
       "chunkCount": 3,
-      "uploadLatencyMs": 426.011
+      "uploadLatencyMs": 428.927
     },
     {
-      "id": 53,
+      "id": 86,
       "title": "02-支付网关规范.md",
       "fileType": "MD",
       "fileSize": 1156,
       "status": "READY",
       "chunkCount": 3,
-      "uploadLatencyMs": 41.759
+      "uploadLatencyMs": 53.697
     },
     {
-      "id": 54,
+      "id": 87,
       "title": "03-错误码手册.md",
       "fileType": "MD",
       "fileSize": 1159,
       "status": "READY",
       "chunkCount": 3,
-      "uploadLatencyMs": 46.91
+      "uploadLatencyMs": 37.417
     },
     {
-      "id": 55,
+      "id": 88,
       "title": "04-RabbitMQ接入规范.md",
       "fileType": "MD",
       "fileSize": 1117,
       "status": "READY",
       "chunkCount": 3,
-      "uploadLatencyMs": 38.842
+      "uploadLatencyMs": 24.014
     },
     {
-      "id": 56,
+      "id": 89,
       "title": "05-Redis缓存规范.md",
       "fileType": "MD",
       "fileSize": 1180,
       "status": "READY",
       "chunkCount": 3,
-      "uploadLatencyMs": 48.222
+      "uploadLatencyMs": 24.267
     },
     {
-      "id": 57,
+      "id": 90,
       "title": "06-Docker部署指南.md",
       "fileType": "MD",
       "fileSize": 1102,
       "status": "READY",
       "chunkCount": 3,
-      "uploadLatencyMs": 35.374
+      "uploadLatencyMs": 64.024
     },
     {
-      "id": 58,
+      "id": 91,
       "title": "07-权限与安全规范.md",
       "fileType": "MD",
       "fileSize": 1140,
       "status": "READY",
       "chunkCount": 3,
-      "uploadLatencyMs": 23.885
+      "uploadLatencyMs": 25.154
     },
     {
-      "id": 59,
+      "id": 92,
       "title": "08-发版与回滚流程.md",
       "fileType": "MD",
       "fileSize": 1020,
       "status": "READY",
       "chunkCount": 3,
-      "uploadLatencyMs": 30.468
+      "uploadLatencyMs": 15.308
     },
     {
-      "id": 60,
+      "id": 93,
       "title": "09-告警与排障手册.md",
       "fileType": "MD",
       "fileSize": 1064,
       "status": "READY",
       "chunkCount": 3,
-      "uploadLatencyMs": 27.078
+      "uploadLatencyMs": 22.931
     },
     {
-      "id": 61,
+      "id": 94,
       "title": "10-研发报销与考勤制度.md",
       "fileType": "MD",
       "fileSize": 999,
       "status": "READY",
       "chunkCount": 3,
-      "uploadLatencyMs": 30.68
+      "uploadLatencyMs": 23.865
     },
     {
-      "id": 62,
+      "id": 95,
       "title": "11-DocPilot简介与技术栈.md",
       "fileType": "MD",
       "fileSize": 2217,
       "status": "READY",
       "chunkCount": 5,
-      "uploadLatencyMs": 44.604
+      "uploadLatencyMs": 36.538
     },
     {
-      "id": 63,
+      "id": 96,
       "title": "12-DocPilot核心架构与存储设计.md",
       "fileType": "MD",
       "fileSize": 2577,
       "status": "READY",
       "chunkCount": 5,
-      "uploadLatencyMs": 32.875
+      "uploadLatencyMs": 38.333
     },
     {
-      "id": 64,
+      "id": 97,
       "title": "13-DocPilot错误码与限流规范.md",
       "fileType": "MD",
       "fileSize": 2064,
       "status": "READY",
       "chunkCount": 4,
-      "uploadLatencyMs": 45.413
+      "uploadLatencyMs": 24.86
     },
     {
-      "id": 65,
+      "id": 98,
       "title": "14-DocPilot认证权限与部署指南.md",
       "fileType": "MD",
       "fileSize": 2285,
       "status": "READY",
       "chunkCount": 3,
-      "uploadLatencyMs": 23.698
+      "uploadLatencyMs": 16.658
     }
   ],
   "upload_latencies_ms": [
-    426.011,
-    41.759,
-    46.91,
-    38.842,
-    48.222,
-    35.374,
-    23.885,
-    30.468,
-    27.078,
-    30.68,
-    44.604,
-    32.875,
-    45.413,
-    23.698
+    428.927,
+    53.697,
+    37.417,
+    24.014,
+    24.267,
+    64.024,
+    25.154,
+    15.308,
+    22.931,
+    23.865,
+    36.538,
+    38.333,
+    24.86,
+    16.658
   ],
   "metrics": {
-    "upload_p95_ms": 426.011,
+    "upload_p95_ms": 428.927,
     "recall_at_5": 0.933333,
     "recall_at_5_hits": 42,
     "non_trap_count": 45,
@@ -173,12 +173,12 @@
     "citation_valid_count": 45,
     "no_unverified_tokens_rate": 0.977778,
     "no_unverified_tokens_count": 44,
-    "avg_latency_ms_cache_miss": 1060.178,
+    "avg_latency_ms_cache_miss": 955.667,
     "cache_miss_latency_samples": 45,
     "cache_hit_attempts": 5,
     "cache_hit_count": 4,
     "cache_verified": false,
-    "cache_hit_avg_latency_ms": 12.5
+    "cache_hit_avg_latency_ms": 16.75
   },
   "results": [
     {
@@ -190,15 +190,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-001-c8531b0d",
+        "sessionId": "eval-q-001-91a71bf3",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1174,
-          "documentId": 52,
+          "chunkId": 1272,
+          "documentId": 85,
           "docTitle": "01-订单中心设计.md",
           "sectionPath": "订单中心设计 > 订单状态与超时关闭",
           "snippet": "[01-订单中心设计.md > 订单中心设计 > 订单状态与超时关闭]\n订单创建后进入 `PENDING_PAYMENT`（待支付）状态；支付成功后流转为 `PAID`，再由履约系统推进到 `FULFILLING` 和 `COMPLETED`。待支付订单在创建后 **30分钟** 内未完成支付，系统会自动关闭订单并释放已锁定的库存。订单一旦进入 `FULFILLING`，用户端不允许再主动取消。",
@@ -207,17 +207,18 @@
         }
       ],
       "done": {
-        "latencyMs": 796,
+        "latencyMs": 923,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "待支付订单在创建后 **30分钟** 内未完成支付，系统会自动关闭订单并释放已锁定的库存 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 796,
-      "client_elapsed_ms": 863.498,
+      "latency_ms": 923,
+      "client_elapsed_ms": 945.535,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "01-订单中心设计.md",
@@ -266,15 +267,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-002-e85e5d72",
+        "sessionId": "eval-q-002-4edd8ab5",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1175,
-          "documentId": 52,
+          "chunkId": 1273,
+          "documentId": 85,
           "docTitle": "01-订单中心设计.md",
           "sectionPath": "订单中心设计 > 支付回调与履约通知",
           "snippet": "[01-订单中心设计.md > 订单中心设计 > 支付回调与履约通知]\n支付网关回调使用 `paymentNo` 作为幂等键，同一个 `paymentNo` 的重复通知在 **7天** 内只会被处理一次。订单中心确认支付成功后，必须在 **5秒** 内通过事务消息通知履约系统；如果当时发送失败，本地消息表会每 **10秒** 重试一次，最多重试 **6次**，超过上限后转入人工补偿队列。",
@@ -283,17 +284,18 @@
         }
       ],
       "done": {
-        "latencyMs": 868,
+        "latencyMs": 954,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "订单中心通过**事务消息 + 本地消息表重试**机制保证履约通知最终送达：订单中心确认支付成功后，必须在 5 秒内通过事务消息通知履约系统；如果当时发送失败，本地消息表会每 10 秒重试一次，最多重试 6 次，超过上限后转入人工补偿队列 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 868,
-      "client_elapsed_ms": 908.089,
+      "latency_ms": 954,
+      "client_elapsed_ms": 982.922,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "01-订单中心设计.md",
@@ -389,15 +391,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-003-b3a6f3a9",
+        "sessionId": "eval-q-003-f2fd86b2",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1177,
-          "documentId": 53,
+          "chunkId": 1275,
+          "documentId": 86,
           "docTitle": "02-支付网关规范.md",
           "sectionPath": "支付网关规范 > 渠道路由与交易限额",
           "snippet": "[02-支付网关规范.md > 支付网关规范 > 渠道路由与交易限额]\n单笔支付金额大于或等于 **5000元** 时必须路由到网银通道；金额低于 5000元 时优先使用微信支付或支付宝。单笔支付请求的超时时间为 **8秒**，同一个订单最多重试 **2次**。退款只能退回原支付渠道，并且必须在原交易成功后 **180天** 内发起，超期退款需要走线下人工流程。",
@@ -406,11 +408,12 @@
         }
       ],
       "done": {
-        "latencyMs": 884,
+        "latencyMs": 722,
         "invalidCitationsRemoved": 0,
         "unverifiedTokens": [
           "6000"
-        ]
+        ],
+        "refused": false
       },
       "answer": "单笔支付金额大于或等于 5000 元时必须路由到网银通道，因此 6000 元的订单会被路由到网银通道 [1]。",
       "refused": false,
@@ -419,8 +422,8 @@
       "unverified_tokens": [
         "6000"
       ],
-      "latency_ms": 884,
-      "client_elapsed_ms": 912.548,
+      "latency_ms": 722,
+      "client_elapsed_ms": 772.63,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "02-支付网关规范.md",
@@ -475,15 +478,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-004-c212fb5d",
+        "sessionId": "eval-q-004-f3743468",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1179,
-          "documentId": 53,
+          "chunkId": 1277,
+          "documentId": 86,
           "docTitle": "02-支付网关规范.md",
           "sectionPath": "支付网关规范 > 回调验签与重试",
           "snippet": "[02-支付网关规范.md > 支付网关规范 > 回调验签与重试]\n回调验签失败时返回错误码 `50031`，不得变更交易状态，并记录商户号和请求摘要。支付渠道返回 429 或 5xx 时，网关按 **1秒、2秒、4秒** 的间隔重试；验签失败、参数缺失或金额不一致均不重试，直接记录失败原因并通知商户。",
@@ -492,8 +495,8 @@
         },
         {
           "index": 5,
-          "chunkId": 1182,
-          "documentId": 54,
+          "chunkId": 1280,
+          "documentId": 87,
           "docTitle": "03-错误码手册.md",
           "sectionPath": "错误码手册 > 依赖与摄取错误",
           "snippet": "[03-错误码手册.md > 错误码手册 > 依赖与摄取错误]\n错误码 `50012` 表示 Embedding 服务连续 **3次** 返回 429，文档摄取已失败并进入 `FAILED` 状态，可调用 `POST /api/documents/{docId}/retry` 手动重试。错误码 `50031` 表示支付渠道回调验签失败。依赖类临时错误 HTTP 429 和 5xx 最多自动重试 *",
@@ -502,23 +505,25 @@
         }
       ],
       "done": {
-        "latencyMs": 697,
+        "latencyMs": 759,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "支付渠道返回 429 或 5xx 时，网关按 **1秒、2秒、4秒** 的间隔重试 [1]。依赖类临时错误 HTTP 429 和 5xx 最多自动重试 **3次**，退避间隔依次为 1秒、2秒、4秒 [5]。\n\n需注意：验签失败、参数缺失或金额不一致均不重试，直接记录失败原因并通知商户 [1]。",
+      "answer": "支付渠道返回 429 或 5xx 时，支付网关按 **1秒、2秒、4秒** 的间隔重试 [1]。依赖类临时错误 HTTP 429 和 5xx 最多自动重试 **3次**，退避间隔依次为 1秒、2秒、4秒 [5]。\n\n需注意：验签失败、参数缺失或金额不一致均不重试，直接记录失败原因并通知商户 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 697,
-      "client_elapsed_ms": 718.518,
+      "latency_ms": 759,
+      "client_elapsed_ms": 781.987,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "02-支付网关规范.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -631,15 +636,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-005-9ef16b6b",
+        "sessionId": "eval-q-005-a8877f6c",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1180,
-          "documentId": 54,
+          "chunkId": 1278,
+          "documentId": 87,
           "docTitle": "03-错误码手册.md",
           "sectionPath": "错误码手册 > 参数与上传错误",
           "snippet": "[03-错误码手册.md > 错误码手册 > 参数与上传错误]\n错误码 `40023` 表示上传文档超过 **20MB** 大小限制，应检查配置项 `spring.servlet.multipart.max-file-size`，或者压缩文件后重新上传。错误码 `40017` 表示分页参数 `size` 不在 **1到100** 之间。所有 `400xx` 错误都属于请求参数错误，调用方修正参数后",
@@ -647,9 +652,19 @@
           "endLine": 5
         },
         {
+          "index": 2,
+          "chunkId": 1314,
+          "documentId": 97,
+          "docTitle": "13-DocPilot错误码与限流规范.md",
+          "sectionPath": "DocPilot 错误码与限流规范 > 2. 业务错误码清单",
+          "snippet": "[13-DocPilot错误码与限流规范.md > DocPilot 错误码与限流规范 > 2. 业务错误码清单]\n `PAYLOAD_TOO_LARGE`）：上传文档超过 **20MB** 限制。\n- `42900`（HTTP `429` / `TOO_MANY_REQUESTS`）：触发 Redis 固定窗口限流，提示“请求过于频繁，请稍后再试”。\n- `50000`（HTTP `500` /",
+          "startLine": 9,
+          "endLine": 16
+        },
+        {
           "index": 3,
-          "chunkId": 1215,
-          "documentId": 64,
+          "chunkId": 1313,
+          "documentId": 97,
           "docTitle": "13-DocPilot错误码与限流规范.md",
           "sectionPath": "DocPilot 错误码与限流规范 > 2. 业务错误码清单",
           "snippet": "[13-DocPilot错误码与限流规范.md > DocPilot 错误码与限流规范 > 2. 业务错误码清单]\n- `40000`（HTTP `400` / `BAD_REQUEST`）：请求参数错误、JSON 格式非法、字段类型不匹配、缺少上传文件，或管理员尝试禁用/降级自己。\n- `40100`（HTTP `401` / `UNAUTHORIZED`）：未登录、用户名或密码错误、JWT 已",
@@ -658,23 +673,41 @@
         }
       ],
       "done": {
-        "latencyMs": 1163,
+        "latencyMs": 951,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "上传文档超过 20MB 大小限制时，系统会报错误码 `40023`（对应业务错误码 `41300`，HTTP `413` / `PAYLOAD_TOO_LARGE`）[1][3]。此时应检查配置项 `spring.servlet.multipart.max-file-size`，或压缩文件后重新上传[1]。",
+      "answer": "上传文档超过 20MB 大小限制时，错误码手册中给出的错误码是 `40023`，应检查配置项 `spring.servlet.multipart.max-file-size`，或压缩文件后重新上传 [1]。业务错误码清单中对应的错误码为 `41300`（HTTP `413` / `PAYLOAD_TOO_LARGE`），同样表示上传文档超过 20MB 限制 [2][3]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1163,
-      "client_elapsed_ms": 1195.452,
+      "latency_ms": 951,
+      "client_elapsed_ms": 967.942,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "03-错误码手册.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -763,15 +796,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-006-d1b2e179",
+        "sessionId": "eval-q-006-058bf83b",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1181,
-          "documentId": 54,
+          "chunkId": 1279,
+          "documentId": 87,
           "docTitle": "03-错误码手册.md",
           "sectionPath": "错误码手册 > 鉴权与权限错误",
           "snippet": "[03-错误码手册.md > 错误码手册 > 鉴权与权限错误]\n错误码 `40108` 表示 JWT 已过期、签名无效或已超过 **24小时** 有效期，用户应重新登录获取新令牌。错误码 `40312` 表示当前用户无权访问目标知识库，应检查知识库可见范围、所属部门和所有者。`401xx` 与 `403xx` 错误均不得自动重试，需要先修正认证信息或访问权限。",
@@ -780,25 +813,24 @@
         }
       ],
       "done": {
-        "latencyMs": 976,
+        "latencyMs": 805,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "登录令牌失效后，调用方应重新登录获取新令牌 [1]。错误码 `40108` 表示 JWT 已过期、签名无效或已超过 24 小时有效期 [1]。\n\n这类鉴权错误不会自动重试：`401xx` 与 `403xx` 错误均不得自动重试，需要先修正认证信息或访问权限 [1]。",
+      "answer": "登录令牌失效后，调用方应重新登录获取新令牌；错误码 `40108` 表示 JWT 已过期、签名无效或已超过 24 小时有效期 [1]。这类鉴权错误不会自动重试：`401xx` 与 `403xx` 错误均不得自动重试，需要先修正认证信息或访问权限 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 976,
-      "client_elapsed_ms": 1021.601,
+      "latency_ms": 805,
+      "client_elapsed_ms": 843.677,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "03-错误码手册.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -891,15 +923,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-007-be19b00c",
+        "sessionId": "eval-q-007-bd26b93a",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1184,
-          "documentId": 55,
+          "chunkId": 1282,
+          "documentId": 88,
           "docTitle": "04-RabbitMQ接入规范.md",
           "sectionPath": "RabbitMQ接入规范 > 可靠投递约束",
           "snippet": "[04-RabbitMQ接入规范.md > RabbitMQ接入规范 > 可靠投递约束]\n生产者只有在数据库事务真正提交后才能发送摄取消息，避免事务回滚后产生查不到文档记录的“幽灵消息”。消息体只携带 `documentId` 和 `kbId`，不传文件内容。消费者使用手动 ACK，并把 `prefetch` 设置为 **2**，以限制单个消费者的未确认消息数量。",
@@ -908,8 +940,8 @@
         },
         {
           "index": 5,
-          "chunkId": 1210,
-          "documentId": 63,
+          "chunkId": 1308,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 1. 异步文档摄取流程",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 1. 异步文档摄取流程]\n支持 `MD`、`TXT`、`PDF` 三类文档，单文件上限 **20MB**，上传后不会在 HTTP 请求内同步解析，而是立即返回 `PENDING` 状态。\n\n1. 通过 `FileStorage` 单趟流式读取文件并同步计算 SHA-256 哈希与字节数，服务端生成 `<",
@@ -918,23 +950,25 @@
         }
       ],
       "done": {
-        "latencyMs": 1251,
+        "latencyMs": 1276,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "数据库写入尚未最终成功时不能提前投递摄取消息，是因为生产者只有在数据库事务真正提交后才能发送摄取消息，否则事务回滚后会产生查不到文档记录的“幽灵消息”[1]。文档摄取流程同样要求在事务提交后（`afterCommit`）才向 RabbitMQ 队列 `doc.ingest.queue` 发送摄取消息[5]。",
+      "answer": "数据库写入尚未最终成功时不能提前投递摄取消息，是因为生产者只有在数据库事务真正提交后才能发送摄取消息，否则事务回滚后会产生查不到文档记录的“幽灵消息”[1]。异步文档摄取流程同样要求事务提交后（`afterCommit`）才向 RabbitMQ 队列 `doc.ingest.queue` 发送摄取消息[5]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1251,
-      "client_elapsed_ms": 1291.173,
+      "latency_ms": 1276,
+      "client_elapsed_ms": 1315.513,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "04-RabbitMQ接入规范.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -1023,15 +1057,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-008-ccf1b4c7",
+        "sessionId": "eval-q-008-749a7d5a",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 2,
-          "chunkId": 1211,
-          "documentId": 63,
+          "chunkId": 1309,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 1. 异步文档摄取流程",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 1. 异步文档摄取流程]\n标题分块（默认 chunk-size `500`、overlap `80`），同时记录切片的 `start_line` 和 `end_line`。\n5. 置为 `INDEXING` 后在数据库事务外调用 Embedding API（连接超时 **5 秒**、读取超时 **30 ",
@@ -1040,8 +1074,8 @@
         },
         {
           "index": 1,
-          "chunkId": 1182,
-          "documentId": 54,
+          "chunkId": 1280,
+          "documentId": 87,
           "docTitle": "03-错误码手册.md",
           "sectionPath": "错误码手册 > 依赖与摄取错误",
           "snippet": "[03-错误码手册.md > 错误码手册 > 依赖与摄取错误]\n错误码 `50012` 表示 Embedding 服务连续 **3次** 返回 429，文档摄取已失败并进入 `FAILED` 状态，可调用 `POST /api/documents/{docId}/retry` 手动重试。错误码 `50031` 表示支付渠道回调验签失败。依赖类临时错误 HTTP 429 和 5xx 最多自动重试 *",
@@ -1050,23 +1084,33 @@
         }
       ],
       "done": {
-        "latencyMs": 1166,
+        "latencyMs": 1002,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "文档摄取遇到不可重试异常或达到重试上限时，消息会以 `requeue=false` 进入死信队列 `doc.ingest.dlq`，文档被标记为 `FAILED`，之后可调用 `POST /api/documents/{docId}/retry` 手动重跑 [2]。\n\n补充说明：依赖类临时错误（HTTP 429 和 5xx）最多自动重试 3 次，退避间隔依次为 1 秒、2 秒、4 秒 [1]；例如 Embedding 服务连续 3 次返回 429 时，错误码为 `50012`，文档摄取失败并进入 `FAILED` 状态，同样可通过上述 retry 接口手动重试 [1]。",
+      "answer": "文档摄取遇到不可重试异常或达到重试上限时，消息会以 `requeue=false` 进入死信队列 `doc.ingest.dlq`，文档被标记为 `FAILED`，之后可调用 `POST /api/documents/{docId}/retry` 手动重跑 [2]。\n\n补充说明：依赖类临时错误（HTTP 429 和 5xx）最多自动重试 3 次，退避间隔依次为 1 秒、2 秒、4 秒 [1]；例如 Embedding 服务连续 3 次返回 429 时，错误码为 `50012`，文档摄取失败并进入 `FAILED` 状态，可调用 `POST /api/documents/{docId}/retry` 手动重试 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1166,
-      "client_elapsed_ms": 1209.114,
+      "latency_ms": 1002,
+      "client_elapsed_ms": 1036.855,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
       "retrieval_hit": false,
       "event_names": [
         "meta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -1246,15 +1290,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-009-5d9e76bb",
+        "sessionId": "eval-q-009-41b1b7f2",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1186,
-          "documentId": 56,
+          "chunkId": 1284,
+          "documentId": 89,
           "docTitle": "05-Redis缓存规范.md",
           "sectionPath": "Redis缓存规范 > 缓存键与版本失效",
           "snippet": "[05-Redis缓存规范.md > Redis缓存规范 > 缓存键与版本失效]\n问答缓存 Key 的格式为 `docpilot:qa:<kbVers>:<questionHash>`。问题文本先执行 `trim`、合并连续空白并转为小写，然后计算 SHA-256 哈希，不把问题原文放入 Key。Key 中必须包含知识库当前的 `cache_ver`；重索引后版本号自增即可切换到新 Key，旧缓存",
@@ -1263,8 +1307,8 @@
         },
         {
           "index": 3,
-          "chunkId": 1213,
-          "documentId": 63,
+          "chunkId": 1311,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略]\n问答接口 `POST /api/chat/stream` 采用 `pgvector` 向量检索与 `tsvector` 全文检索双路召回，每路默认 Top-20，经 `FULL OUTER JOIN` + RRF（`rrf-k = 60`）融合后取 Top-5。\n\n- 检索",
@@ -1273,8 +1317,8 @@
         },
         {
           "index": 4,
-          "chunkId": 1187,
-          "documentId": 56,
+          "chunkId": 1285,
+          "documentId": 89,
           "docTitle": "05-Redis缓存规范.md",
           "sectionPath": "Redis缓存规范 > 低置信答案不准入",
           "snippet": "[05-Redis缓存规范.md > Redis缓存规范 > 低置信答案不准入]\n只有同时满足以下条件才允许写入缓存：不是拒答、被移除的非法引用数为 **0**、未核实关键数字列表为空、最高向量相似度不低于 **0.65**、回答非空。配置项 `docpilot.rag.cache-min-similarity` 的默认值为 **0.65**，`docpilot.rag.cache-ttl-min",
@@ -1283,23 +1327,43 @@
         }
       ],
       "done": {
-        "latencyMs": 1495,
+        "latencyMs": 1465,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "知识库重新索引后，旧问答缓存通过版本号切换实现逻辑失效：缓存 Key 中必须包含知识库当前的 `cache_ver`，重索引后版本号自增即可切换到新 Key，旧缓存依靠 TTL 自然过期 [1]。缓存 TTL 默认 60 分钟 [3][4]。\n\n不使用批量扫描删除的原因是：规范明确禁止在生产环境使用 `KEYS *` 批量删除 [1]，并通过将 `knowledge_base.cache_ver` 编入 Redis Key 实现逻辑失效，不使用 `KEYS *` [3]。",
+      "answer": "知识库重新索引后，旧问答缓存通过版本号切换实现逻辑失效：缓存 Key 格式为 `docpilot:qa:<kbVers>:<questionHash>`，其中必须包含知识库当前的 `cache_ver`；重索引后版本号自增即可切换到新 Key，旧缓存依靠 TTL 自然过期 [1]。缓存 TTL 默认 60 分钟 [3][4]。\n\n不使用批量扫描删除的原因是：规范明确禁止在生产环境使用 `KEYS *` 批量删除 [1]，缓存失效通过将 `knowledge_base.cache_ver` 编入 Redis Key 实现逻辑失效，不使用 `KEYS *` [3]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1495,
-      "client_elapsed_ms": 1537.614,
+      "latency_ms": 1465,
+      "client_elapsed_ms": 1478.487,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "05-Redis缓存规范.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -1434,15 +1498,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-010-03b055e8",
+        "sessionId": "eval-q-010-8f4e8b3b",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1187,
-          "documentId": 56,
+          "chunkId": 1285,
+          "documentId": 89,
           "docTitle": "05-Redis缓存规范.md",
           "sectionPath": "Redis缓存规范 > 低置信答案不准入",
           "snippet": "[05-Redis缓存规范.md > Redis缓存规范 > 低置信答案不准入]\n只有同时满足以下条件才允许写入缓存：不是拒答、被移除的非法引用数为 **0**、未核实关键数字列表为空、最高向量相似度不低于 **0.65**、回答非空。配置项 `docpilot.rag.cache-min-similarity` 的默认值为 **0.65**，`docpilot.rag.cache-ttl-min",
@@ -1451,8 +1515,8 @@
         },
         {
           "index": 2,
-          "chunkId": 1213,
-          "documentId": 63,
+          "chunkId": 1311,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略]\n问答接口 `POST /api/chat/stream` 采用 `pgvector` 向量检索与 `tsvector` 全文检索双路召回，每路默认 Top-20，经 `FULL OUTER JOIN` + RRF（`rrf-k = 60`）融合后取 Top-5。\n\n- 检索",
@@ -1461,76 +1525,24 @@
         }
       ],
       "done": {
-        "latencyMs": 1706,
+        "latencyMs": 1094,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "不会写入缓存。\n\n根据参考资料，写入缓存必须同时满足多个条件：不是拒答、被移除的非法引用数为 0、未核实关键数字列表为空、最高向量相似度不低于阈值、回答非空 [1]。其中“未核实关键数字列表为空”这一条件，意味着只要回答中含有未核实数字，就不满足准入条件 [1]。\n\n关于相似度阈值，两份资料给出的数值不一致：[1] 中 `docpilot.rag.cache-min-similarity` 默认值为 0.65，而 [2] 中 `cache-min-similarity` 为 0.55。但无论采用哪个阈值，“相似度不高”若低于该阈值，同样不满足准入条件 [1][2]。\n\n因此，一条相似度不高且含有未核实数字的回答，因同时不满足“未核实关键数字列表为空”和“最高向量相似度不低于阈值”两项条件，不会被写入热点问答缓存 [1][2]。",
+      "answer": "不会。根据缓存准入条件，写入缓存必须同时满足：不是拒答、被移除的非法引用数为 0、未核实关键数字列表为空、最高向量相似度不低于阈值、回答非空 [1]。该回答含有未核实数字（`unverifiedTokens` 非空），且相似度不高，因此不满足准入条件，不会被写入热点问答缓存 [1][2]。\n\n注：两份资料对相似度阈值的表述不一致——[1] 中 `cache-min-similarity` 默认值为 0.65，[2] 中为 0.55；但无论采用哪个阈值，未核实数字非空这一条件本身已足以阻止写入缓存 [1][2]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1706,
-      "client_elapsed_ms": 1717.972,
+      "latency_ms": 1094,
+      "client_elapsed_ms": 1114.596,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "05-Redis缓存规范.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -1694,15 +1706,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-011-d84c855c",
+        "sessionId": "eval-q-011-c428eed8",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1191,
-          "documentId": 57,
+          "chunkId": 1289,
+          "documentId": 90,
           "docTitle": "06-Docker部署指南.md",
           "sectionPath": "Docker部署指南 > 构建与启动验证",
           "snippet": "[06-Docker部署指南.md > Docker部署指南 > 构建与启动验证]\n发布镜像前执行 `mvn -q -DskipTests package` 和 `docker compose build --no-cache`。启动命令为 `docker compose up -d`。启动后通过 `docker compose ps` 确认四个服务均为 healthy，再访问 `/api/hea",
@@ -1711,8 +1723,8 @@
         },
         {
           "index": 4,
-          "chunkId": 1220,
-          "documentId": 65,
+          "chunkId": 1318,
+          "documentId": 98,
           "docTitle": "14-DocPilot认证权限与部署指南.md",
           "sectionPath": "DocPilot 认证权限与部署指南 > 3. 环境变量与生产配置",
           "snippet": "[14-DocPilot认证权限与部署指南.md > DocPilot 认证权限与部署指南 > 3. 环境变量与生产配置]\n- 复制 `.env.example` 为 `.env` 后，必须填入 `DOCPILOT_LLM_API_KEY` 与 `DOCPILOT_EMBED_API_KEY`。\n- 若本机 `5432` 端口被其他 PostgreSQL 占用，可将 `DOCPILOT_DB_PO",
@@ -1721,8 +1733,8 @@
         },
         {
           "index": 2,
-          "chunkId": 1189,
-          "documentId": 57,
+          "chunkId": 1287,
+          "documentId": 90,
           "docTitle": "06-Docker部署指南.md",
           "sectionPath": "Docker部署指南 > 运行参数与健康检查",
           "snippet": "[06-Docker部署指南.md > Docker部署指南 > 运行参数与健康检查]\nDocPilot 应用镜像基于 Eclipse Temurin 21 JRE，容器内以非 root 用户 `docpilot`（UID 10001）运行，服务端口为 **8080**。容器健康检查调用 `GET /api/health`，每 **30秒** 检查一次，单次超时 **5秒**，连续 **3次** ",
@@ -1731,8 +1743,8 @@
         },
         {
           "index": 3,
-          "chunkId": 1190,
-          "documentId": 57,
+          "chunkId": 1288,
+          "documentId": 90,
           "docTitle": "06-Docker部署指南.md",
           "sectionPath": "Docker部署指南 > 编排组件与数据卷",
           "snippet": "[06-Docker部署指南.md > Docker部署指南 > 编排组件与数据卷]\n`docker-compose.yml` 启动 PostgreSQL 16（含 pgvector）、Redis 7 和 RabbitMQ 3.13-management 三个依赖服务。用户上传的文件必须挂载到宿主机持久卷 `/app/data/uploads`，否则应用容器重建后文件会丢失。数据库结构迁移由 Fl",
@@ -1741,23 +1753,47 @@
         }
       ],
       "done": {
-        "latencyMs": 1828,
+        "latencyMs": 1349,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "根据参考资料，确认容器编排启动后就绪的方式如下：\n\n1. **查看容器健康状态**：启动命令为 `docker compose up -d`，启动后通过 `docker compose ps` 确认四个服务均为 healthy [1]。`docker-compose.yml` 中的 `docpilot-postgres`、`docpilot-rabbitmq`、`docpilot-redis` 与 `docpilot-minio` 四个容器均已配置 `healthcheck` 健康检查 [4]。\n\n2. **验证应用健康接口**：访问 `/api/health`，确认返回状态为 `UP` [1]。容器健康检查即调用 `GET /api/health`，每 30 秒检查一次，单次超时 5 秒，连续 3 次失败会被判定为 unhealthy [2]。\n\n3. **验证应用可用性**：最后用测试账号调用登录接口，确认应用可用 [1]。\n\n补充说明：发布镜像前需执行 `mvn -q -DskipTests package` 和 `docker compose build --no-cache` [1]；数据库结构迁移由 Flyway 在应用启动时自动执行，无需人工逐个运行 SQL [3]。",
+      "answer": "根据参考资料，容器编排启动后的就绪确认方式如下：\n\n1. **启动编排**：执行 `docker compose up -d` 启动服务 [1]。\n2. **确认服务健康状态**：启动后通过 `docker compose ps` 确认四个服务均为 healthy [1]。`docker-compose.yml` 包含 `docpilot-postgres`、`docpilot-rabbitmq`、`docpilot-redis` 与 `docpilot-minio` 四个容器，均已配置 `healthcheck` 健康检查 [4]。\n3. **验证应用健康接口**：访问 `/api/health`，确认返回状态为 `UP` [1]。容器健康检查同样调用 `GET /api/health`，每 30 秒检查一次，单次超时 5 秒，连续 3 次失败会被判定为 unhealthy [2]。\n4. **验证应用可用性**：最后用测试账号调用登录接口，确认应用可用 [1]。\n\n补充说明：数据库结构迁移由 Flyway 在应用启动时自动执行，无需人工逐个运行 SQL [3]；生产部署启用 `SPRING_PROFILES_ACTIVE=prod` 时，漏配任意必需敏感项将在启动阶段直接失败（Fail-Fast）[4]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1828,
-      "client_elapsed_ms": 1847.907,
+      "latency_ms": 1349,
+      "client_elapsed_ms": 1379.233,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "06-Docker部署指南.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -2025,50 +2061,113 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-012-62fc7fed",
+        "sessionId": "eval-q-012-eebd217d",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 4,
-          "chunkId": 1212,
-          "documentId": 63,
+          "chunkId": 1310,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 2. 可插拔文件存储（MinIO 与本地磁盘）",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 2. 可插拔文件存储（MinIO 与本地磁盘）]\nDocPilot 抽象了 `FileStorage` 接口，默认启用 **MinIO 对象存储**（兼容 S3 协议），也可以通过环境变量 `DOCPILOT_STORAGE_TYPE=local` 切回本地磁盘存储。\n\n- `MinioFileStor",
           "startLine": 17,
           "endLine": 20
-        },
-        {
-          "index": 3,
-          "chunkId": 1210,
-          "documentId": 63,
-          "docTitle": "12-DocPilot核心架构与存储设计.md",
-          "sectionPath": "DocPilot 核心架构与存储设计 > 1. 异步文档摄取流程",
-          "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 1. 异步文档摄取流程]\n支持 `MD`、`TXT`、`PDF` 三类文档，单文件上限 **20MB**，上传后不会在 HTTP 请求内同步解析，而是立即返回 `PENDING` 状态。\n\n1. 通过 `FileStorage` 单趟流式读取文件并同步计算 SHA-256 哈希与字节数，服务端生成 `<",
-          "startLine": 7,
-          "endLine": 13
         }
       ],
       "done": {
-        "latencyMs": 1802,
+        "latencyMs": 2123,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "根据参考资料，可确认以下与文档存储相关的内容：\n\n- DocPilot 抽象了 `FileStorage` 接口，默认启用 MinIO 对象存储（兼容 S3 协议），也可通过环境变量 `DOCPILOT_STORAGE_TYPE=local` 切回本地磁盘存储 [4]。\n- `MinioFileStorage` 默认 Bucket 名称为 `docpilot`，删除知识库时按前缀 `<kbId>/` 递归清理全部对象 [4]。\n- `LocalFileStorage` 默认根目录为 `./data/uploads`，并严格校验绝对规范路径以防止路径穿越 [4]。\n- 上传文件由服务端生成 `<kbId>/<uuid>.<ext>` 作为存储 Key [3]。\n\n但参考资料中**未找到**关于“重建应用容器时如何避免原始文档丢失”的部署或持久化配置说明（例如容器卷挂载、数据目录持久化等）。未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
+      "answer": "根据参考资料，可确认以下与“避免重建应用容器时丢失用户上传原始文档”相关的依据：\n\n- DocPilot 抽象了 `FileStorage` 接口，默认启用 **MinIO 对象存储**（兼容 S3 协议），也可以通过环境变量 `DOCPILOT_STORAGE_TYPE=local` 切回本地磁盘存储 [4]。将文件存储在 MinIO 这类独立对象存储中，而非依赖应用容器本地文件系统，可避免容器重建导致文件丢失（此推论基于 [4] 的存储架构描述）。\n- `MinioFileStorage` 默认端口 API `9000`、控制台 `9001`，默认 Bucket 名称为 `docpilot`；首次写入时通过双重检查锁幂等创建 Bucket；删除知识库时按前缀 `<kbId>/` 递归清理全部对象 [4]。\n- 若使用 `LocalFileStorage`，默认根目录为 `./data/uploads`，并严格校验绝对规范路径以防止路径穿越 [4]。该方式依赖本地磁盘路径，参考资料未说明其在容器重建场景下的持久化保障措施。\n\n需要说明的是：参考资料中**未找到**关于容器重建时本地存储卷挂载、数据备份或迁移的具体操作指引；若采用本地磁盘存储，如何保证 `./data/uploads` 在容器重建后仍然保留，当前资料不足以回答。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1802,
-      "client_elapsed_ms": 1815.894,
+      "latency_ms": 2123,
+      "client_elapsed_ms": 2142.021,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
       "retrieval_hit": false,
       "event_names": [
         "meta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -2300,15 +2399,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-013-8d7462b4",
+        "sessionId": "eval-q-013-34a96b88",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1192,
-          "documentId": 58,
+          "chunkId": 1290,
+          "documentId": 91,
           "docTitle": "07-权限与安全规范.md",
           "sectionPath": "权限与安全规范 > 角色与知识库可见性",
           "snippet": "[07-权限与安全规范.md > 权限与安全规范 > 角色与知识库可见性]\n系统角色分为 `ADMIN`、`EDITOR`、`USER`。知识库可见范围分为 `PUBLIC`、`DEPT`、`PRIVATE`：管理员可访问全部知识库；`DEPT` 只允许同部门用户访问；`PRIVATE` 只允许创建人本人访问。权限条件必须前置到检索 SQL 的 `WHERE` 子句，未授权知识库不得进入候选集。只",
@@ -2317,8 +2416,8 @@
         },
         {
           "index": 4,
-          "chunkId": 1188,
-          "documentId": 56,
+          "chunkId": 1286,
+          "documentId": 89,
           "docTitle": "05-Redis缓存规范.md",
           "sectionPath": "Redis缓存规范 > 权限隔离与故障降级",
           "snippet": "[05-Redis缓存规范.md > Redis缓存规范 > 权限隔离与故障降级]\n缓存键只能基于“用户可见知识库与请求知识库的交集”构建，禁止使用客户端原始请求列表，防止跨部门越权命中缓存。Redis 读取或写入失败时记录 warn 日志并按未命中降级处理，不得中断主问答链路。命中缓存后仍需写入审计日志并标记 `cacheHit=true`。",
@@ -2327,8 +2426,8 @@
         },
         {
           "index": 2,
-          "chunkId": 1194,
-          "documentId": 58,
+          "chunkId": 1292,
+          "documentId": 91,
           "docTitle": "07-权限与安全规范.md",
           "sectionPath": "权限与安全规范 > 审计与越权防护",
           "snippet": "[07-权限与安全规范.md > 权限与安全规范 > 审计与越权防护]\n审计日志查询接口 `GET /api/audit/logs` 仅允许 `ADMIN` 角色访问，普通用户调用时应返回 HTTP 403 而不是 500。写入审计日志采用尽力而为策略，审计落库失败不能影响已经完成的问答响应。跨部门缓存键必须基于权限交集构建，避免越权命中他人的缓存答案。",
@@ -2337,17 +2436,18 @@
         }
       ],
       "done": {
-        "latencyMs": 1174,
+        "latencyMs": 1594,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "普通员工不能访问其他部门的部门可见知识库。`DEPT` 可见范围只允许同部门用户访问，`PRIVATE` 只允许创建人本人访问，管理员可访问全部知识库 [1]。\n\n隔离在检索层完成：权限条件必须前置到检索 SQL 的 `WHERE` 子句，未授权知识库不得进入候选集 [1]。此外，缓存键也必须基于“用户可见知识库与请求知识库的交集”构建，禁止使用客户端原始请求列表，以防跨部门越权命中缓存 [4]；跨部门缓存键同样要求基于权限交集构建 [2]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1174,
-      "client_elapsed_ms": 1193.308,
+      "latency_ms": 1594,
+      "client_elapsed_ms": 1640.385,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "07-权限与安全规范.md",
@@ -2497,15 +2597,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-014-e508470e",
+        "sessionId": "eval-q-014-b45a347f",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1194,
-          "documentId": 58,
+          "chunkId": 1292,
+          "documentId": 91,
           "docTitle": "07-权限与安全规范.md",
           "sectionPath": "权限与安全规范 > 审计与越权防护",
           "snippet": "[07-权限与安全规范.md > 权限与安全规范 > 审计与越权防护]\n审计日志查询接口 `GET /api/audit/logs` 仅允许 `ADMIN` 角色访问，普通用户调用时应返回 HTTP 403 而不是 500。写入审计日志采用尽力而为策略，审计落库失败不能影响已经完成的问答响应。跨部门缓存键必须基于权限交集构建，避免越权命中他人的缓存答案。",
@@ -2514,17 +2614,18 @@
         }
       ],
       "done": {
-        "latencyMs": 750,
+        "latencyMs": 786,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "不会。写入审计日志采用尽力而为策略，审计落库失败不能影响已经完成的问答响应 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 750,
-      "client_elapsed_ms": 772.25,
+      "latency_ms": 786,
+      "client_elapsed_ms": 828.103,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "07-权限与安全规范.md",
@@ -2567,15 +2668,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-015-db863fb4",
+        "sessionId": "eval-q-015-101063d0",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1195,
-          "documentId": 59,
+          "chunkId": 1293,
+          "documentId": 92,
           "docTitle": "08-发版与回滚流程.md",
           "sectionPath": "发版与回滚流程 > 发布窗口与审批",
           "snippet": "[08-发版与回滚流程.md > 发版与回滚流程 > 发布窗口与审批]\n生产环境常规发布窗口为每周 **周二、周四 14:00-17:00**，必须提前创建变更单并获得 **两名** 负责人审批。发布采用灰度方式：先导入 **10%** 流量观察 **15分钟**；核心接口错误率超过 **1%** 时必须立即回滚。每季度最后 **3个工作日** 为封网期，只允许紧急修复发布。",
@@ -2584,8 +2685,8 @@
         },
         {
           "index": 2,
-          "chunkId": 1200,
-          "documentId": 60,
+          "chunkId": 1298,
+          "documentId": 93,
           "docTitle": "09-告警与排障手册.md",
           "sectionPath": "告警与排障手册 > 日志与升级机制",
           "snippet": "[09-告警与排障手册.md > 告警与排障手册 > 日志与升级机制]\n应用日志保留 **14天**，审计日志保留 **180天**。值班人员 **15分钟** 内无法定位 P1 根因时，必须升级到二级值班和模块负责人。故障恢复后 **2个工作日** 内提交复盘报告，写明时间线、根因、影响范围和后续改进项。",
@@ -2594,23 +2695,26 @@
         }
       ],
       "done": {
-        "latencyMs": 957,
+        "latencyMs": 1424,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "根据参考资料，生产灰度期间核心接口错误率超过 **1%** 时必须立即回滚 [1]。灰度发布先导入 **10%** 流量观察 **15分钟** [1]。\n\n关于值班人员在错误率异常升高时的具体升级与排障流程，参考资料仅提到：值班人员 **15分钟** 内无法定位 P1 根因时，必须升级到二级值班和模块负责人 [2]；故障恢复后 **2个工作日** 内提交复盘报告，写明时间线、根因、影响范围和后续改进项 [2]。\n\n除上述内容外，未在当前有权访问的知识库中找到针对“灰度期间错误率异常升高”更具体的值班处置步骤依据，请补充文档或换个问法。",
+      "answer": "根据参考资料，生产灰度期间核心接口错误率超过 **1%** 时必须立即回滚 [1]。灰度发布先导入 **10%** 流量观察 **15分钟** [1]。\n\n关于值班人员在错误率异常升高时的具体排障与升级操作，参考资料中仅提到：值班人员 **15分钟** 内无法定位 P1 根因时，必须升级到二级值班和模块负责人 [2]；故障恢复后 **2个工作日** 内提交复盘报告，写明时间线、根因、影响范围和后续改进项 [2]。\n\n至于错误率异常升高是否属于 P1、以及除回滚外的具体处置步骤，未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 957,
-      "client_elapsed_ms": 992.511,
+      "latency_ms": 1424,
+      "client_elapsed_ms": 1442.598,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "08-发版与回滚流程.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
+        "delta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -2778,110 +2882,41 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-016-0f453109",
+        "sessionId": "eval-q-016-78abf20b",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1197,
-          "documentId": 59,
+          "chunkId": 1295,
+          "documentId": 92,
           "docTitle": "08-发版与回滚流程.md",
           "sectionPath": "发版与回滚流程 > 数据库变更约束",
           "snippet": "[08-发版与回滚流程.md > 发版与回滚流程 > 数据库变更约束]\n数据库只执行向前兼容的 Flyway 迁移，脚本一经发布不得修改，也不直接执行 down 回滚。应用回滚时数据库结构必须仍然兼容上一版本，因此新增列默认允许 NULL 或提供默认值，删除列需要拆成两次发布完成。",
           "startLine": 13,
           "endLine": 13
-        },
-        {
-          "index": 4,
-          "chunkId": 1190,
-          "documentId": 57,
-          "docTitle": "06-Docker部署指南.md",
-          "sectionPath": "Docker部署指南 > 编排组件与数据卷",
-          "snippet": "[06-Docker部署指南.md > Docker部署指南 > 编排组件与数据卷]\n`docker-compose.yml` 启动 PostgreSQL 16（含 pgvector）、Redis 7 和 RabbitMQ 3.13-management 三个依赖服务。用户上传的文件必须挂载到宿主机持久卷 `/app/data/uploads`，否则应用容器重建后文件会丢失。数据库结构迁移由 Fl",
-          "startLine": 9,
-          "endLine": 9
         }
       ],
       "done": {
-        "latencyMs": 839,
+        "latencyMs": 767,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "根据参考资料：\n\n**新增字段要求可空或有默认值的原因**：数据库只执行向前兼容的 Flyway 迁移，脚本一经发布不得修改，也不直接执行 down 回滚；应用回滚时数据库结构必须仍然兼容上一版本，因此新增列默认允许 NULL 或提供默认值 [1]。\n\n**应用回滚时不会回退迁移脚本**：参考资料明确说明不直接执行 down 回滚，数据库只执行向前兼容的 Flyway 迁移，脚本一经发布不得修改 [1]。此外，数据库结构迁移由 Flyway 在应用启动时自动执行，无需人工逐个运行 SQL [4]。",
+      "answer": "数据库变更要求新增列默认允许 NULL 或提供默认值，是因为应用回滚时数据库结构必须仍然兼容上一版本 [1]。同时，数据库只执行向前兼容的 Flyway 迁移，脚本一经发布不得修改，也不直接执行 down 回滚 [1]。因此，应用回滚时不会回退迁移脚本 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 839,
-      "client_elapsed_ms": 878.039,
+      "latency_ms": 767,
+      "client_elapsed_ms": 815.755,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "08-发版与回滚流程.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -2967,15 +3002,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-017-e8632a7d",
+        "sessionId": "eval-q-017-d8755f72",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1199,
-          "documentId": 60,
+          "chunkId": 1297,
+          "documentId": 93,
           "docTitle": "09-告警与排障手册.md",
           "sectionPath": "告警与排障手册 > 故障排查顺序",
           "snippet": "[09-告警与排障手册.md > 告警与排障手册 > 故障排查顺序]\n出现问答失败时，依次检查 `/api/health`、PostgreSQL 连接池、Redis 延迟、RabbitMQ 队列堆积和死信队列。Embedding 或 LLM 返回 429 时，先确认供应商限流窗口，再按 **1秒、2秒、4秒** 退避重试。每条请求携带 `X-Trace-Id`，排障时应先按该标识检索日志。",
@@ -2984,8 +3019,8 @@
         },
         {
           "index": 2,
-          "chunkId": 1200,
-          "documentId": 60,
+          "chunkId": 1298,
+          "documentId": 93,
           "docTitle": "09-告警与排障手册.md",
           "sectionPath": "告警与排障手册 > 日志与升级机制",
           "snippet": "[09-告警与排障手册.md > 告警与排障手册 > 日志与升级机制]\n应用日志保留 **14天**，审计日志保留 **180天**。值班人员 **15分钟** 内无法定位 P1 根因时，必须升级到二级值班和模块负责人。故障恢复后 **2个工作日** 内提交复盘报告，写明时间线、根因、影响范围和后续改进项。",
@@ -2994,53 +3029,24 @@
         }
       ],
       "done": {
-        "latencyMs": 1514,
+        "latencyMs": 810,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "线上大面积问答失败时，值班人员应按以下顺序定位问题：\n\n1. 先检查 `/api/health` [1]；\n2. 再检查 PostgreSQL 连接池 [1]；\n3. 然后检查 Redis 延迟 [1]；\n4. 接着检查 RabbitMQ 队列堆积 [1]；\n5. 最后检查死信队列 [1]。\n\n排障时应先按每条请求携带的 `X-Trace-Id` 检索日志 [1]。若 Embedding 或 LLM 返回 429，应先确认供应商限流窗口，再按 **1秒、2秒、4秒** 退避重试 [1]。\n\n此外，值班人员 **15分钟** 内无法定位 P1 根因时，必须升级到二级值班和模块负责人 [2]。",
+      "answer": "线上大面积问答失败时，值班人员应按以下顺序定位问题：\n\n1. 先按请求携带的 `X-Trace-Id` 检索日志 [1]。\n2. 依次检查 `/api/health`、PostgreSQL 连接池、Redis 延迟、RabbitMQ 队列堆积和死信队列 [1]。\n3. 若 Embedding 或 LLM 返回 429，先确认供应商限流窗口，再按 1秒、2秒、4秒 退避重试 [1]。\n\n此外，值班人员 15分钟内无法定位 P1 根因时，必须升级到二级值班和模块负责人 [2]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1514,
-      "client_elapsed_ms": 1547.807,
+      "latency_ms": 810,
+      "client_elapsed_ms": 838.796,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "09-告警与排障手册.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -3193,15 +3199,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-018-73692e9c",
+        "sessionId": "eval-q-018-c0c7a829",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1199,
-          "documentId": 60,
+          "chunkId": 1297,
+          "documentId": 93,
           "docTitle": "09-告警与排障手册.md",
           "sectionPath": "告警与排障手册 > 故障排查顺序",
           "snippet": "[09-告警与排障手册.md > 告警与排障手册 > 故障排查顺序]\n出现问答失败时，依次检查 `/api/health`、PostgreSQL 连接池、Redis 延迟、RabbitMQ 队列堆积和死信队列。Embedding 或 LLM 返回 429 时，先确认供应商限流窗口，再按 **1秒、2秒、4秒** 退避重试。每条请求携带 `X-Trace-Id`，排障时应先按该标识检索日志。",
@@ -3210,17 +3216,18 @@
         }
       ],
       "done": {
-        "latencyMs": 966,
+        "latencyMs": 982,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "遇到供应商限流错误（Embedding 或 LLM 返回 429）时，排障手册建议先确认供应商限流窗口，再按 **1秒、2秒、4秒** 的间隔退避重试 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 966,
-      "client_elapsed_ms": 996.813,
+      "latency_ms": 982,
+      "client_elapsed_ms": 1001.771,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "09-告警与排障手册.md",
@@ -3292,15 +3299,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-019-9658752d",
+        "sessionId": "eval-q-019-e9b97833",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1201,
-          "documentId": 61,
+          "chunkId": 1299,
+          "documentId": 94,
           "docTitle": "10-研发报销与考勤制度.md",
           "sectionPath": "研发报销与考勤制度 > 差旅与费用报销",
           "snippet": "[10-研发报销与考勤制度.md > 研发报销与考勤制度 > 差旅与费用报销]\n出差住宿报销上限为：一线城市 **600元/晚**，其他城市 **450元/晚**；出差餐补标准为 **80元/天**。单张出租车发票金额超过 **200元** 时，报销单必须填写事由并由项目负责人审批。发票须在费用发生后 **15个工作日** 内提交，审批通过后 **5个工作日** 内打款。",
@@ -3309,17 +3316,18 @@
         }
       ],
       "done": {
-        "latencyMs": 941,
+        "latencyMs": 1015,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "研发同学出差住宿报销上限为：一线城市 600元/晚，其他城市 450元/晚 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 941,
-      "client_elapsed_ms": 974.582,
+      "latency_ms": 1015,
+      "client_elapsed_ms": 1034.277,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "10-研发报销与考勤制度.md",
@@ -3365,15 +3373,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-020-9c289bf7",
+        "sessionId": "eval-q-020-dadde725",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1202,
-          "documentId": 61,
+          "chunkId": 1300,
+          "documentId": 94,
           "docTitle": "10-研发报销与考勤制度.md",
           "sectionPath": "研发报销与考勤制度 > 弹性考勤",
           "snippet": "[10-研发报销与考勤制度.md > 研发报销与考勤制度 > 弹性考勤]\n核心工作时间为 **10:00-17:00**，员工可以在 **8:30-10:00** 之间弹性到岗，保证每日工作满 **8小时**。每月迟到超过 **3次** 的，超出部分按事假 **0.5天/次** 计。忘记打卡需在 **2个工作日** 内提交补卡申请，由直属主管审批。",
@@ -3382,17 +3390,18 @@
         }
       ],
       "done": {
-        "latencyMs": 1210,
+        "latencyMs": 868,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "根据参考资料，员工可以在 **8:30-10:00** 之间弹性到岗，因此早上最晚 **10:00** 到岗仍属于弹性考勤范围 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1210,
-      "client_elapsed_ms": 1236.356,
+      "latency_ms": 868,
+      "client_elapsed_ms": 898.554,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "10-研发报销与考勤制度.md",
@@ -3453,15 +3462,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-021-edda96a4",
+        "sessionId": "eval-q-021-9c0ed4e5",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1176,
-          "documentId": 52,
+          "chunkId": 1274,
+          "documentId": 85,
           "docTitle": "01-订单中心设计.md",
           "sectionPath": "订单中心设计 > 订单号与查询接口",
           "snippet": "[01-订单中心设计.md > 订单中心设计 > 订单号与查询接口]\n订单号格式为 `ORD-` 加 **8位** 日期和 **8位** 序列号，例如 `ORD-2026122200000001`。订单详情查询接口为 `GET /api/orders/{orderNo}`。该接口默认只返回最近 **90天** 内的订单；查询更早的历史订单时必须额外携带 `includeArchived=true`",
@@ -3470,33 +3479,24 @@
         }
       ],
       "done": {
-        "latencyMs": 1063,
+        "latencyMs": 1395,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "订单号格式为 `ORD-` 加 8 位日期和 8 位序列号，即日期和序列号各为 8 位 [1]。",
+      "answer": "订单号格式为 `ORD-` 加 **8位** 日期和 **8位** 序列号 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1063,
-      "client_elapsed_ms": 1109.262,
+      "latency_ms": 1395,
+      "client_elapsed_ms": 1407.387,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "01-订单中心设计.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -3537,23 +3537,24 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-022-10086adf",
+        "sessionId": "eval-q-022-a72f097f",
         "cacheHit": false,
         "refused": false
       },
       "citations": [],
       "done": {
-        "latencyMs": 935,
+        "latencyMs": 696,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 935,
-      "client_elapsed_ms": 959.385,
+      "latency_ms": 696,
+      "client_elapsed_ms": 710.669,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -3591,15 +3592,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-023-d6798f51",
+        "sessionId": "eval-q-023-34125b36",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1180,
-          "documentId": 54,
+          "chunkId": 1278,
+          "documentId": 87,
           "docTitle": "03-错误码手册.md",
           "sectionPath": "错误码手册 > 参数与上传错误",
           "snippet": "[03-错误码手册.md > 错误码手册 > 参数与上传错误]\n错误码 `40023` 表示上传文档超过 **20MB** 大小限制，应检查配置项 `spring.servlet.multipart.max-file-size`，或者压缩文件后重新上传。错误码 `40017` 表示分页参数 `size` 不在 **1到100** 之间。所有 `400xx` 错误都属于请求参数错误，调用方修正参数后",
@@ -3608,24 +3609,24 @@
         }
       ],
       "done": {
-        "latencyMs": 990,
+        "latencyMs": 617,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "错误码 `40023` 表示上传文档超过 **20MB** 大小限制，应检查配置项 `spring.servlet.multipart.max-file-size`，或者压缩文件后重新上传 [1]。该错误属于 `400xx` 请求参数错误，调用方修正参数后可以重新发起，不进入自动重试 [1]。",
+      "answer": "错误码 `40023` 表示上传文档超过 **20MB** 大小限制，应检查配置项 `spring.servlet.multipart.max-file-size`，或者压缩文件后重新上传 [1]。该错误属于 `400xx` 请求参数错误，调用方修正参数后可重新发起，不进入自动重试 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 990,
-      "client_elapsed_ms": 1008.199,
+      "latency_ms": 617,
+      "client_elapsed_ms": 629.411,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "03-错误码手册.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -3709,15 +3710,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-024-a6298914",
+        "sessionId": "eval-q-024-53a218ec",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1183,
-          "documentId": 55,
+          "chunkId": 1281,
+          "documentId": 88,
           "docTitle": "04-RabbitMQ接入规范.md",
           "sectionPath": "RabbitMQ接入规范 > 摄取链路拓扑",
           "snippet": "[04-RabbitMQ接入规范.md > RabbitMQ接入规范 > 摄取链路拓扑]\n文档摄取主交换机为 `doc.ingest.exchange`，类型为 Direct 且设置为 durable；主队列为 `doc.ingest.queue`，使用路由键 `doc.ingest` 绑定到主交换机。死信交换机为 `doc.ingest.dlx`，死信队列为 `doc.ingest.dlq`，死",
@@ -3726,17 +3727,18 @@
         }
       ],
       "done": {
-        "latencyMs": 1320,
+        "latencyMs": 779,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "文档摄取主队列 `doc.ingest.queue` 绑定的路由键是 `doc.ingest` [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1320,
-      "client_elapsed_ms": 1337.691,
+      "latency_ms": 779,
+      "client_elapsed_ms": 794.649,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "04-RabbitMQ接入规范.md",
@@ -3782,15 +3784,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-025-e17bc1ba",
+        "sessionId": "eval-q-025-a1a5dcac",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 3,
-          "chunkId": 1187,
-          "documentId": 56,
+          "chunkId": 1285,
+          "documentId": 89,
           "docTitle": "05-Redis缓存规范.md",
           "sectionPath": "Redis缓存规范 > 低置信答案不准入",
           "snippet": "[05-Redis缓存规范.md > Redis缓存规范 > 低置信答案不准入]\n只有同时满足以下条件才允许写入缓存：不是拒答、被移除的非法引用数为 **0**、未核实关键数字列表为空、最高向量相似度不低于 **0.65**、回答非空。配置项 `docpilot.rag.cache-min-similarity` 的默认值为 **0.65**，`docpilot.rag.cache-ttl-min",
@@ -3799,8 +3801,8 @@
         },
         {
           "index": 1,
-          "chunkId": 1213,
-          "documentId": 63,
+          "chunkId": 1311,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略]\n问答接口 `POST /api/chat/stream` 采用 `pgvector` 向量检索与 `tsvector` 全文检索双路召回，每路默认 Top-20，经 `FULL OUTER JOIN` + RRF（`rrf-k = 60`）融合后取 Top-5。\n\n- 检索",
@@ -3809,30 +3811,24 @@
         }
       ],
       "done": {
-        "latencyMs": 1320,
+        "latencyMs": 997,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "配置项 `docpilot.rag.cache-min-similarity` 的默认值为 **0.65** [3]。\n\n需注意：参考资料 [1] 中另提到热点问答缓存准入阈值 `cache-min-similarity` 为 **0.55** [1]，与 [3] 的默认值不一致，建议以实际配置文件为准并核对文档版本。",
+      "answer": "配置项 `docpilot.rag.cache-min-similarity` 的默认值为 **0.65** [3]。\n\n需要注意，参考资料中存在不一致：另一处资料提到热点问答缓存准入阈值 `cache-min-similarity` 为 **0.55** [1]。两处数值冲突，建议以实际配置文件或最新规范为准。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1320,
-      "client_elapsed_ms": 1340.604,
+      "latency_ms": 997,
+      "client_elapsed_ms": 1034.488,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "05-Redis缓存规范.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -3919,15 +3915,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-026-755a72e4",
+        "sessionId": "eval-q-026-dc9185c5",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1189,
-          "documentId": 57,
+          "chunkId": 1287,
+          "documentId": 90,
           "docTitle": "06-Docker部署指南.md",
           "sectionPath": "Docker部署指南 > 运行参数与健康检查",
           "snippet": "[06-Docker部署指南.md > Docker部署指南 > 运行参数与健康检查]\nDocPilot 应用镜像基于 Eclipse Temurin 21 JRE，容器内以非 root 用户 `docpilot`（UID 10001）运行，服务端口为 **8080**。容器健康检查调用 `GET /api/health`，每 **30秒** 检查一次，单次超时 **5秒**，连续 **3次** ",
@@ -3936,17 +3932,18 @@
         }
       ],
       "done": {
-        "latencyMs": 634,
+        "latencyMs": 580,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "容器健康检查每 **30秒** 检查一次，连续 **3次** 失败会被判定为 unhealthy [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 634,
-      "client_elapsed_ms": 655.979,
+      "latency_ms": 580,
+      "client_elapsed_ms": 595.032,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "06-Docker部署指南.md",
@@ -3992,15 +3989,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-027-78568172",
+        "sessionId": "eval-q-027-feb756b3",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1218,
-          "documentId": 65,
+          "chunkId": 1316,
+          "documentId": 98,
           "docTitle": "14-DocPilot认证权限与部署指南.md",
           "sectionPath": "DocPilot 认证权限与部署指南 > 1. 认证与 JWT 即时吊销",
           "snippet": "[14-DocPilot认证权限与部署指南.md > DocPilot 认证权限与部署指南 > 1. 认证与 JWT 即时吊销]\n- 登录接口 `POST /api/auth/login` 使用 BCrypt 校验密码；用户名不存在时也会执行一次预计算的假哈希校验，用于缓解耗时枚举攻击。\n- JWT 采用 HS256 签名，密钥长度至少 **32 字节**，默认有效期 **24 小时**，载荷包含",
@@ -4009,8 +4006,8 @@
         },
         {
           "index": 2,
-          "chunkId": 1193,
-          "documentId": 58,
+          "chunkId": 1291,
+          "documentId": 91,
           "docTitle": "07-权限与安全规范.md",
           "sectionPath": "权限与安全规范 > 令牌与密码安全",
           "snippet": "[07-权限与安全规范.md > 权限与安全规范 > 令牌与密码安全]\n访问令牌放在 `Authorization: Bearer <token>` 请求头中，JWT 默认有效期为 **24小时**，签名密钥的 UTF-8 字节长度不得少于 **32字节**。用户密码使用 BCrypt 保存，禁止明文存储。API Key、JWT 密钥和数据库密码不得写入日志或异常消息。",
@@ -4019,17 +4016,18 @@
         }
       ],
       "done": {
-        "latencyMs": 1204,
+        "latencyMs": 649,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "JWT 签名密钥的 UTF-8 字节长度下限为 **32 字节** [1][2]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1204,
-      "client_elapsed_ms": 1218.43,
+      "latency_ms": 649,
+      "client_elapsed_ms": 657.828,
       "first_hit_rank": 2,
       "reciprocal_rank": 0.5,
       "matched_doc_title": "07-权限与安全规范.md",
@@ -4073,15 +4071,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-028-ba217a02",
+        "sessionId": "eval-q-028-a4b4af30",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1195,
-          "documentId": 59,
+          "chunkId": 1293,
+          "documentId": 92,
           "docTitle": "08-发版与回滚流程.md",
           "sectionPath": "发版与回滚流程 > 发布窗口与审批",
           "snippet": "[08-发版与回滚流程.md > 发版与回滚流程 > 发布窗口与审批]\n生产环境常规发布窗口为每周 **周二、周四 14:00-17:00**，必须提前创建变更单并获得 **两名** 负责人审批。发布采用灰度方式：先导入 **10%** 流量观察 **15分钟**；核心接口错误率超过 **1%** 时必须立即回滚。每季度最后 **3个工作日** 为封网期，只允许紧急修复发布。",
@@ -4090,17 +4088,18 @@
         }
       ],
       "done": {
-        "latencyMs": 1072,
+        "latencyMs": 695,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "生产发布灰度阶段先导入 **10%** 流量，观察 **15分钟** [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1072,
-      "client_elapsed_ms": 1112.554,
+      "latency_ms": 695,
+      "client_elapsed_ms": 704.957,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "08-发版与回滚流程.md",
@@ -4141,15 +4140,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-029-89223c2b",
+        "sessionId": "eval-q-029-86ef31a5",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1198,
-          "documentId": 60,
+          "chunkId": 1296,
+          "documentId": 93,
           "docTitle": "09-告警与排障手册.md",
           "sectionPath": "告警与排障手册 > 告警分级与触发阈值",
           "snippet": "[09-告警与排障手册.md > 告警与排障手册 > 告警分级与触发阈值]\nP1 告警要求 **5分钟** 内响应，P2 告警要求 **30分钟** 内响应。核心接口 5xx 比例超过 **2%** 且持续 **3分钟** 触发 P1；接口 p95 延迟超过 **2000ms** 且持续 **5分钟** 触发 P2。消息队列就绪消息数超过 **1000条** 并持续 5分钟 触发 P2，磁盘使用率",
@@ -4158,17 +4157,18 @@
         }
       ],
       "done": {
-        "latencyMs": 956,
+        "latencyMs": 662,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "核心接口 5xx 比例超过 **2%** 且持续 **3分钟** 会触发 P1 告警 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 956,
-      "client_elapsed_ms": 996.634,
+      "latency_ms": 662,
+      "client_elapsed_ms": 673.881,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "09-告警与排障手册.md",
@@ -4218,15 +4218,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-030-424a8fdc",
+        "sessionId": "eval-q-030-adf89d97",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1201,
-          "documentId": 61,
+          "chunkId": 1299,
+          "documentId": 94,
           "docTitle": "10-研发报销与考勤制度.md",
           "sectionPath": "研发报销与考勤制度 > 差旅与费用报销",
           "snippet": "[10-研发报销与考勤制度.md > 研发报销与考勤制度 > 差旅与费用报销]\n出差住宿报销上限为：一线城市 **600元/晚**，其他城市 **450元/晚**；出差餐补标准为 **80元/天**。单张出租车发票金额超过 **200元** 时，报销单必须填写事由并由项目负责人审批。发票须在费用发生后 **15个工作日** 内提交，审批通过后 **5个工作日** 内打款。",
@@ -4235,17 +4235,18 @@
         }
       ],
       "done": {
-        "latencyMs": 659,
+        "latencyMs": 588,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "单张出租车发票金额超过 **200元** 时，报销单必须填写事由并由项目负责人审批 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 659,
-      "client_elapsed_ms": 674.938,
+      "latency_ms": 588,
+      "client_elapsed_ms": 610.828,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "10-研发报销与考勤制度.md",
@@ -4289,23 +4290,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-031-a4a2ed88",
+        "sessionId": "eval-q-031-fefc9bcb",
         "cacheHit": false,
         "refused": false
       },
       "citations": [],
       "done": {
-        "latencyMs": 561,
+        "latencyMs": 1075,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 561,
-      "client_elapsed_ms": 570.79,
+      "latency_ms": 1075,
+      "client_elapsed_ms": 1105.391,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -4341,23 +4343,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-032-a3e28c77",
+        "sessionId": "eval-q-032-a0814116",
         "cacheHit": false,
         "refused": false
       },
       "citations": [],
       "done": {
-        "latencyMs": 933,
+        "latencyMs": 576,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 933,
-      "client_elapsed_ms": 960.408,
+      "latency_ms": 576,
+      "client_elapsed_ms": 584.163,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -4393,23 +4396,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-033-73204dbd",
+        "sessionId": "eval-q-033-80fe5c35",
         "cacheHit": false,
         "refused": false
       },
       "citations": [],
       "done": {
-        "latencyMs": 1031,
+        "latencyMs": 472,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1031,
-      "client_elapsed_ms": 1048.627,
+      "latency_ms": 472,
+      "client_elapsed_ms": 505.997,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -4445,23 +4449,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-034-8bfe7ae7",
+        "sessionId": "eval-q-034-e233ad5b",
         "cacheHit": false,
         "refused": false
       },
       "citations": [],
       "done": {
-        "latencyMs": 749,
+        "latencyMs": 481,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 749,
-      "client_elapsed_ms": 774.864,
+      "latency_ms": 481,
+      "client_elapsed_ms": 503.476,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -4497,23 +4502,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-035-335dd706",
+        "sessionId": "eval-q-035-87d66047",
         "cacheHit": false,
         "refused": false
       },
       "citations": [],
       "done": {
-        "latencyMs": 1185,
+        "latencyMs": 954,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1185,
-      "client_elapsed_ms": 1201.336,
+      "latency_ms": 954,
+      "client_elapsed_ms": 997.593,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -4549,23 +4555,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-036-5a0e79ac",
+        "sessionId": "eval-q-036-675de74d",
         "cacheHit": false,
         "refused": false
       },
       "citations": [],
       "done": {
-        "latencyMs": 582,
+        "latencyMs": 788,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 582,
-      "client_elapsed_ms": 600.591,
+      "latency_ms": 788,
+      "client_elapsed_ms": 799.202,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -4601,23 +4608,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-037-d843ff4b",
+        "sessionId": "eval-q-037-1a88251f",
         "cacheHit": false,
         "refused": true
       },
       "citations": [],
       "done": {
-        "latencyMs": 186,
+        "latencyMs": 154,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": true,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 186,
-      "client_elapsed_ms": 200.149,
+      "latency_ms": 154,
+      "client_elapsed_ms": 164.512,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -4636,23 +4644,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-038-b3005a42",
+        "sessionId": "eval-q-038-9b25e135",
         "cacheHit": false,
         "refused": true
       },
       "citations": [],
       "done": {
-        "latencyMs": 125,
+        "latencyMs": 131,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": true,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 125,
-      "client_elapsed_ms": 146.934,
+      "latency_ms": 131,
+      "client_elapsed_ms": 154.853,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -4671,23 +4680,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-039-91af16a7",
+        "sessionId": "eval-q-039-9f53a4e6",
         "cacheHit": false,
         "refused": true
       },
       "citations": [],
       "done": {
-        "latencyMs": 170,
+        "latencyMs": 135,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": true,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 170,
-      "client_elapsed_ms": 182.542,
+      "latency_ms": 135,
+      "client_elapsed_ms": 161.401,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -4706,23 +4716,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-040-1a8d56b2",
+        "sessionId": "eval-q-040-26e82de9",
         "cacheHit": false,
         "refused": true
       },
       "citations": [],
       "done": {
-        "latencyMs": 136,
+        "latencyMs": 188,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": true,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 136,
-      "client_elapsed_ms": 149.51,
+      "latency_ms": 188,
+      "client_elapsed_ms": 204.717,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -4743,15 +4754,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-041-c7bd695c",
+        "sessionId": "eval-q-041-47829696",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 2,
-          "chunkId": 1204,
-          "documentId": 62,
+          "chunkId": 1302,
+          "documentId": 95,
           "docTitle": "11-DocPilot简介与技术栈.md",
           "sectionPath": "DocPilot 项目简介与技术栈 > 1. 项目定位",
           "snippet": "[11-DocPilot简介与技术栈.md > DocPilot 项目简介与技术栈 > 1. 项目定位]\nDocPilot 是一个面向研发团队与企业内部资料场景的 **RAG（检索增强生成）知识库问答平台**。它通过“异步文档摄取 + 权限前置混合检索 + 防幻觉引用核验 + 版本化缓存”，让团队能够在隔离部门权限的前提下，基于私有文档获得可溯源的流式问答。",
@@ -4760,23 +4771,30 @@
         }
       ],
       "done": {
-        "latencyMs": 1169,
+        "latencyMs": 1205,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
-      "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。\n\n参考资料中仅说明 DocPilot 是面向研发团队与企业内部资料场景的 RAG 知识库问答平台，通过“异步文档摄取 + 权限前置混合检索 + 防幻觉引用核验 + 版本化缓存”，让团队在隔离部门权限的前提下基于私有文档获得可溯源的流式问答 [2]，但未提及它针对通用大模型在企业内部场景下的具体痛点。",
+      "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。\n\n现有资料仅说明 DocPilot 是面向研发团队与企业内部资料场景的 RAG 知识库问答平台，通过“异步文档摄取 + 权限前置混合检索 + 防幻觉引用核验 + 版本化缓存”，让团队在隔离部门权限的前提下基于私有文档获得可溯源的流式问答 [2]；但资料中未直接说明该平台主要解决通用大模型在企业内部场景下的哪些痛点。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1169,
-      "client_elapsed_ms": 1195.159,
+      "latency_ms": 1205,
+      "client_elapsed_ms": 1226.51,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "11-DocPilot简介与技术栈.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -4892,15 +4910,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-042-a937cf99",
+        "sessionId": "eval-q-042-5c9adae7",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1204,
-          "documentId": 62,
+          "chunkId": 1302,
+          "documentId": 95,
           "docTitle": "11-DocPilot简介与技术栈.md",
           "sectionPath": "DocPilot 项目简介与技术栈 > 1. 项目定位",
           "snippet": "[11-DocPilot简介与技术栈.md > DocPilot 项目简介与技术栈 > 1. 项目定位]\nDocPilot 是一个面向研发团队与企业内部资料场景的 **RAG（检索增强生成）知识库问答平台**。它通过“异步文档摄取 + 权限前置混合检索 + 防幻觉引用核验 + 版本化缓存”，让团队能够在隔离部门权限的前提下，基于私有文档获得可溯源的流式问答。",
@@ -4908,34 +4926,85 @@
           "endLine": 5
         },
         {
+          "index": 2,
+          "chunkId": 1310,
+          "documentId": 96,
+          "docTitle": "12-DocPilot核心架构与存储设计.md",
+          "sectionPath": "DocPilot 核心架构与存储设计 > 2. 可插拔文件存储（MinIO 与本地磁盘）",
+          "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 2. 可插拔文件存储（MinIO 与本地磁盘）]\nDocPilot 抽象了 `FileStorage` 接口，默认启用 **MinIO 对象存储**（兼容 S3 协议），也可以通过环境变量 `DOCPILOT_STORAGE_TYPE=local` 切回本地磁盘存储。\n\n- `MinioFileStor",
+          "startLine": 17,
+          "endLine": 20
+        },
+        {
           "index": 3,
-          "chunkId": 1189,
-          "documentId": 57,
+          "chunkId": 1287,
+          "documentId": 90,
           "docTitle": "06-Docker部署指南.md",
           "sectionPath": "Docker部署指南 > 运行参数与健康检查",
           "snippet": "[06-Docker部署指南.md > Docker部署指南 > 运行参数与健康检查]\nDocPilot 应用镜像基于 Eclipse Temurin 21 JRE，容器内以非 root 用户 `docpilot`（UID 10001）运行，服务端口为 **8080**。容器健康检查调用 `GET /api/health`，每 **30秒** 检查一次，单次超时 **5秒**，连续 **3次** ",
           "startLine": 5,
           "endLine": 5
+        },
+        {
+          "index": 4,
+          "chunkId": 1318,
+          "documentId": 98,
+          "docTitle": "14-DocPilot认证权限与部署指南.md",
+          "sectionPath": "DocPilot 认证权限与部署指南 > 3. 环境变量与生产配置",
+          "snippet": "[14-DocPilot认证权限与部署指南.md > DocPilot 认证权限与部署指南 > 3. 环境变量与生产配置]\n- 复制 `.env.example` 为 `.env` 后，必须填入 `DOCPILOT_LLM_API_KEY` 与 `DOCPILOT_EMBED_API_KEY`。\n- 若本机 `5432` 端口被其他 PostgreSQL 占用，可将 `DOCPILOT_DB_PO",
+          "startLine": 18,
+          "endLine": 21
+        },
+        {
+          "index": 5,
+          "chunkId": 1315,
+          "documentId": 97,
+          "docTitle": "13-DocPilot错误码与限流规范.md",
+          "sectionPath": "DocPilot 错误码与限流规范 > 3. 接口限流规则",
+          "snippet": "[13-DocPilot错误码与限流规范.md > DocPilot 错误码与限流规范 > 3. 接口限流规则]\nDocPilot 通过 `RateLimitFilter` 在 Redis 中基于固定 **60 秒** 时间窗口执行原子 `INCR` 计数限流：\n\n- 登录接口 `POST /api/auth/login`：按客户端 IP（优先取 `X-Forwarded-For` 第一段）限流，",
+          "startLine": 20,
+          "endLine": 24
         }
       ],
       "done": {
-        "latencyMs": 1142,
+        "latencyMs": 1435,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
-      "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。\n\n说明：现有参考资料仅提到 DocPilot 是 RAG 知识库问答平台[1]，以及应用镜像基于 Eclipse Temurin 21 JRE[3]，但未提供后端与前端各自核心技术栈的完整说明，因此无法据此回答。",
+      "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。\n\n说明：提供的参考资料仅涉及 DocPilot 的项目定位（RAG 知识库问答平台）[1]、文件存储实现（MinIO/本地磁盘）[2]、Docker 部署运行参数[3]、环境变量与生产配置[4]以及接口限流规则[5]，其中未包含后端与前端核心技术栈的说明。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1142,
-      "client_elapsed_ms": 1167.593,
+      "latency_ms": 1435,
+      "client_elapsed_ms": 1447.943,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "11-DocPilot简介与技术栈.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -5020,15 +5089,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-043-acd4d9ea",
+        "sessionId": "eval-q-043-d3241d83",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
-          "index": 3,
-          "chunkId": 1205,
-          "documentId": 62,
+          "index": 2,
+          "chunkId": 1303,
+          "documentId": 95,
           "docTitle": "11-DocPilot简介与技术栈.md",
           "sectionPath": "DocPilot 项目简介与技术栈 > 2. 技术栈选型",
           "snippet": "[11-DocPilot简介与技术栈.md > DocPilot 项目简介与技术栈 > 2. 技术栈选型]\n- **后端核心**：Java 21、Spring Boot 3.3.13、Spring Security + JWT（HS256）、`JdbcTemplate`、Jakarta Validation。\n- **数据库与迁移**：PostgreSQL 16 + `pgvector`（1024",
@@ -5037,90 +5106,24 @@
         }
       ],
       "done": {
-        "latencyMs": 1006,
+        "latencyMs": 901,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "根据参考资料，DocPilot 接入向量模型和大语言模型均不依赖大型 AI 框架，而是直接使用 Spring/JDK 原生 HTTP 客户端调用：\n\n- **向量模型（Embedding）**：通过 Spring `RestClient` 直接调用 SiliconFlow 的 `BAAI/bge-m3`（1024 维）向量接口 [3]。\n- **大语言模型（LLM）**：通过 JDK 21 `HttpClient` 调用 DeepSeek 的 `deepseek-chat` 流式接口 [3]。\n- **框架依赖**：资料明确说明“零大型 AI 框架封装”，即不依赖大型 AI 框架 [3]。\n\n综上，DocPilot 接入向量模型使用 Spring `RestClient`，接入大语言模型使用 JDK 21 `HttpClient`，且不依赖大型 AI 框架 [3]。",
+      "answer": "DocPilot 接入向量模型和大语言模型时，不依赖大型 AI 框架，而是直接调用接口[2]：\n\n- **向量模型**：通过 Spring `RestClient` 调用 SiliconFlow 的 `BAAI/bge-m3`（1024 维）向量接口[2]。\n- **大语言模型**：通过 JDK 21 `HttpClient` 调用 DeepSeek 的 `deepseek-chat` 流式接口[2]。\n\n资料明确说明其采用“零大型 AI 框架封装”的方式[2]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1006,
-      "client_elapsed_ms": 1035.534,
+      "latency_ms": 901,
+      "client_elapsed_ms": 923.291,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "11-DocPilot简介与技术栈.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -5253,15 +5256,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-044-b7f1b32c",
+        "sessionId": "eval-q-044-5674e391",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1212,
-          "documentId": 63,
+          "chunkId": 1310,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 2. 可插拔文件存储（MinIO 与本地磁盘）",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 2. 可插拔文件存储（MinIO 与本地磁盘）]\nDocPilot 抽象了 `FileStorage` 接口，默认启用 **MinIO 对象存储**（兼容 S3 协议），也可以通过环境变量 `DOCPILOT_STORAGE_TYPE=local` 切回本地磁盘存储。\n\n- `MinioFileStor",
@@ -5270,24 +5273,24 @@
         }
       ],
       "done": {
-        "latencyMs": 862,
+        "latencyMs": 850,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "DocPilot 默认启用 **MinIO 对象存储**（兼容 S3 协议）来存储文件，其抽象了 `FileStorage` 接口 [1]。若要切换回本地磁盘存储，可通过环境变量 `DOCPILOT_STORAGE_TYPE=local` 进行切换 [1]。",
+      "answer": "DocPilot 默认启用 **MinIO 对象存储**（兼容 S3 协议）来存储文件，其抽象了 `FileStorage` 接口 [1]。若要切换回本地磁盘存储，可通过环境变量 `DOCPILOT_STORAGE_TYPE=local` 实现 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 862,
-      "client_elapsed_ms": 908.998,
+      "latency_ms": 850,
+      "client_elapsed_ms": 892.334,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "12-DocPilot核心架构与存储设计.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -5364,15 +5367,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-045-e25ed7c7",
+        "sessionId": "eval-q-045-10f990f8",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 3,
-          "chunkId": 1211,
-          "documentId": 63,
+          "chunkId": 1309,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 1. 异步文档摄取流程",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 1. 异步文档摄取流程]\n标题分块（默认 chunk-size `500`、overlap `80`），同时记录切片的 `start_line` 和 `end_line`。\n5. 置为 `INDEXING` 后在数据库事务外调用 Embedding API（连接超时 **5 秒**、读取超时 **30 ",
@@ -5381,23 +5384,78 @@
         }
       ],
       "done": {
-        "latencyMs": 722,
+        "latencyMs": 1037,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
-      "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。\n\n参考资料仅说明 Embedding API 调用发生在“数据库事务外”，并给出了连接超时 5 秒、读取超时 30 秒等参数 [3]，但未说明将其放在事务之外执行的原因。",
+      "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。\n\n参考资料中仅提到异步摄取流程会“置为 `INDEXING` 后在数据库事务外调用 Embedding API（连接超时 5 秒、读取超时 30 秒，按响应 `index` 还原顺序）”[3]，以及最后“在短事务内替换旧切片、将文档标记为 `READY` 并递增知识库 `cache_ver`”[3]，但并未说明将 Embedding 请求放在数据库事务之外执行的原因。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 722,
-      "client_elapsed_ms": 744.81,
+      "latency_ms": 1037,
+      "client_elapsed_ms": 1057.478,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "12-DocPilot核心架构与存储设计.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -5475,15 +5533,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-046-f93f1b41",
+        "sessionId": "eval-q-046-65584acf",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 4,
-          "chunkId": 1213,
-          "documentId": 63,
+          "chunkId": 1311,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略]\n问答接口 `POST /api/chat/stream` 采用 `pgvector` 向量检索与 `tsvector` 全文检索双路召回，每路默认 Top-20，经 `FULL OUTER JOIN` + RRF（`rrf-k = 60`）融合后取 Top-5。\n\n- 检索",
@@ -5492,24 +5550,24 @@
         }
       ],
       "done": {
-        "latencyMs": 579,
+        "latencyMs": 707,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "DocPilot 热点问答缓存的准入条件为：相似度需达到 `cache-min-similarity` 阈值 **0.55**，且必须同时满足 `refused=false`、`invalidCitationsRemoved=0`、`unverifiedTokens` 为空 [4]。",
+      "answer": "DocPilot 的热点问答缓存准入需同时满足以下条件：相似度达到 `cache-min-similarity` 阈值 **0.55**，且 `refused=false`、`invalidCitationsRemoved=0`、`unverifiedTokens` 为空 [4]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 579,
-      "client_elapsed_ms": 604.201,
+      "latency_ms": 707,
+      "client_elapsed_ms": 746.724,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "12-DocPilot核心架构与存储设计.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -5582,15 +5640,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-047-1d41306e",
+        "sessionId": "eval-q-047-13b0b47a",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1217,
-          "documentId": 64,
+          "chunkId": 1315,
+          "documentId": 97,
           "docTitle": "13-DocPilot错误码与限流规范.md",
           "sectionPath": "DocPilot 错误码与限流规范 > 3. 接口限流规则",
           "snippet": "[13-DocPilot错误码与限流规范.md > DocPilot 错误码与限流规范 > 3. 接口限流规则]\nDocPilot 通过 `RateLimitFilter` 在 Redis 中基于固定 **60 秒** 时间窗口执行原子 `INCR` 计数限流：\n\n- 登录接口 `POST /api/auth/login`：按客户端 IP（优先取 `X-Forwarded-For` 第一段）限流，",
@@ -5599,24 +5657,24 @@
         }
       ],
       "done": {
-        "latencyMs": 992,
+        "latencyMs": 623,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "当 Redis 暂时不可用时，DocPilot 的限流过滤器会记录告警日志并降级放行请求，以避免缓存抖动拖垮核心登录与问答入口 [1]。",
+      "answer": "当 Redis 暂时不可用时，DocPilot 的限流过滤器会记录告警日志并降级放行，避免缓存抖动拖垮核心登录与问答入口 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 992,
-      "client_elapsed_ms": 1023.936,
+      "latency_ms": 623,
+      "client_elapsed_ms": 669.708,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "13-DocPilot错误码与限流规范.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -5670,15 +5728,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-048-8db6b7f6",
+        "sessionId": "eval-q-048-b96fca4d",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 3,
-          "chunkId": 1219,
-          "documentId": 65,
+          "chunkId": 1317,
+          "documentId": 98,
           "docTitle": "14-DocPilot认证权限与部署指南.md",
           "sectionPath": "DocPilot 认证权限与部署指南 > 2. 初始管理员与组织管理",
           "snippet": "[14-DocPilot认证权限与部署指南.md > DocPilot 认证权限与部署指南 > 2. 初始管理员与组织管理]\n- 非 `prod` 环境：`DevDataInitializer` 幂等初始化 `admin`、`editor_a`、`user_a`、`user_b` 四个开发测试账号。\n- 生产环境（`SPRING_PROFILES_ACTIVE=prod`）：不创建默认测试账号；由",
@@ -5687,17 +5745,18 @@
         }
       ],
       "done": {
-        "latencyMs": 929,
+        "latencyMs": 995,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "删除部门前会显式校验是否存在关联用户或知识库，非空部门将被拒绝删除，并返回错误码 `40900` [3]。",
+      "answer": "删除部门前会显式校验是否存在关联用户或知识库，非空部门会被拒绝删除，并返回错误码 `40900` [3]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 929,
-      "client_elapsed_ms": 956.207,
+      "latency_ms": 995,
+      "client_elapsed_ms": 1050.081,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "14-DocPilot认证权限与部署指南.md",
@@ -5749,15 +5808,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-049-8374f4da",
+        "sessionId": "eval-q-049-5ff7bb68",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1218,
-          "documentId": 65,
+          "chunkId": 1316,
+          "documentId": 98,
           "docTitle": "14-DocPilot认证权限与部署指南.md",
           "sectionPath": "DocPilot 认证权限与部署指南 > 1. 认证与 JWT 即时吊销",
           "snippet": "[14-DocPilot认证权限与部署指南.md > DocPilot 认证权限与部署指南 > 1. 认证与 JWT 即时吊销]\n- 登录接口 `POST /api/auth/login` 使用 BCrypt 校验密码；用户名不存在时也会执行一次预计算的假哈希校验，用于缓解耗时枚举攻击。\n- JWT 采用 HS256 签名，密钥长度至少 **32 字节**，默认有效期 **24 小时**，载荷包含",
@@ -5766,8 +5825,8 @@
         },
         {
           "index": 5,
-          "chunkId": 1193,
-          "documentId": 58,
+          "chunkId": 1291,
+          "documentId": 91,
           "docTitle": "07-权限与安全规范.md",
           "sectionPath": "权限与安全规范 > 令牌与密码安全",
           "snippet": "[07-权限与安全规范.md > 权限与安全规范 > 令牌与密码安全]\n访问令牌放在 `Authorization: Bearer <token>` 请求头中，JWT 默认有效期为 **24小时**，签名密钥的 UTF-8 字节长度不得少于 **32字节**。用户密码使用 BCrypt 保存，禁止明文存储。API Key、JWT 密钥和数据库密码不得写入日志或异常消息。",
@@ -5776,42 +5835,24 @@
         }
       ],
       "done": {
-        "latencyMs": 1653,
+        "latencyMs": 1164,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "会立刻失效。实现机制如下：\n\n1. **版本号递增**：当管理员禁用账号或重置密码（以及修改用户角色/部门）时，数据库自动执行 `token_version = token_version + 1`，并删除对应的 Redis 缓存 [1]。\n2. **JWT 携带版本号**：JWT 载荷中包含 `tv`（`token_version`）字段，服务端在 Redis 中以 `docpilot:auth:tv:<userId>` 缓存当前版本（TTL 5 分钟，禁用或不存在账号存哨兵值 `-1`）[1]。\n3. **即时吊销效果**：由于缓存被删除且数据库版本号已递增，旧 JWT 在下一次请求时立即返回 `401`（错误码 `40100`）[1]。\n\n补充：JWT 采用 HS256 签名，密钥长度至少 32 字节，默认有效期 24 小时 [1][5]；`token_version` 列由 Flyway `V4` 在 `sys_user` 表中新增，默认值为 `1` [1]。",
+      "answer": "会立即失效。实现机制如下：\n\n1. **版本号递增**：管理员禁用账号或重置密码（以及修改用户角色/部门）时，数据库自动执行 `token_version = token_version + 1`，并删除对应的 Redis 缓存 [1]。\n2. **JWT 携带版本号**：JWT 载荷中包含 `tv`（`token_version`）字段，服务端在 Redis 中以 `docpilot:auth:tv:<userId>` 缓存当前版本（TTL 5 分钟，禁用或不存在账号存哨兵值 `-1`）[1]。\n3. **即时吊销效果**：由于缓存被删除且数据库版本已递增，旧 JWT 在下一次请求时版本校验不通过，立即返回 `401`（错误码 `40100`）[1]。\n\n补充：JWT 默认有效期为 24 小时，签名密钥长度至少 32 字节 [1][5]；密码使用 BCrypt 保存，禁止明文存储 [5]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1653,
-      "client_elapsed_ms": 1694.319,
+      "latency_ms": 1164,
+      "client_elapsed_ms": 1211.512,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "14-DocPilot认证权限与部署指南.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -6041,15 +6082,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-050-9ed7c1dd",
+        "sessionId": "eval-q-050-c1ee7f00",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 3,
-          "chunkId": 1219,
-          "documentId": 65,
+          "chunkId": 1317,
+          "documentId": 98,
           "docTitle": "14-DocPilot认证权限与部署指南.md",
           "sectionPath": "DocPilot 认证权限与部署指南 > 2. 初始管理员与组织管理",
           "snippet": "[14-DocPilot认证权限与部署指南.md > DocPilot 认证权限与部署指南 > 2. 初始管理员与组织管理]\n- 非 `prod` 环境：`DevDataInitializer` 幂等初始化 `admin`、`editor_a`、`user_a`、`user_b` 四个开发测试账号。\n- 生产环境（`SPRING_PROFILES_ACTIVE=prod`）：不创建默认测试账号；由",
@@ -6058,8 +6099,8 @@
         },
         {
           "index": 1,
-          "chunkId": 1220,
-          "documentId": 65,
+          "chunkId": 1318,
+          "documentId": 98,
           "docTitle": "14-DocPilot认证权限与部署指南.md",
           "sectionPath": "DocPilot 认证权限与部署指南 > 3. 环境变量与生产配置",
           "snippet": "[14-DocPilot认证权限与部署指南.md > DocPilot 认证权限与部署指南 > 3. 环境变量与生产配置]\n- 复制 `.env.example` 为 `.env` 后，必须填入 `DOCPILOT_LLM_API_KEY` 与 `DOCPILOT_EMBED_API_KEY`。\n- 若本机 `5432` 端口被其他 PostgreSQL 占用，可将 `DOCPILOT_DB_PO",
@@ -6068,17 +6109,18 @@
         }
       ],
       "done": {
-        "latencyMs": 907,
+        "latencyMs": 1098,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "生产环境下，DocPilot 不会创建默认测试账号；由 `AdminBootstrapInitializer` 在启动时检查 `sys_user` 中是否存在 `ADMIN`，若不存在且配置了 `DOCPILOT_INIT_ADMIN_PASSWORD`，会自动创建首个管理员账号（用户名默认 `admin`）；未配置该密码时仅输出告警，绝不写入硬编码弱口令 [3]。\n\n另外，生产部署启用 `SPRING_PROFILES_ACTIVE=prod` 时，`application-prod.yml` 移除了数据库、RabbitMQ、Redis、JWT、LLM、Embedding 的敏感默认值，漏配任意必需项将在启动阶段直接失败（Fail-Fast）[1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 907,
-      "client_elapsed_ms": 926.351,
+      "latency_ms": 1098,
+      "client_elapsed_ms": 1108.392,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "14-DocPilot认证权限与部署指南.md",
@@ -6255,15 +6297,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-051-e038ff6a",
+        "sessionId": "eval-q-051-c4e78926",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1215,
-          "documentId": 64,
+          "chunkId": 1313,
+          "documentId": 97,
           "docTitle": "13-DocPilot错误码与限流规范.md",
           "sectionPath": "DocPilot 错误码与限流规范 > 2. 业务错误码清单",
           "snippet": "[13-DocPilot错误码与限流规范.md > DocPilot 错误码与限流规范 > 2. 业务错误码清单]\n- `40000`（HTTP `400` / `BAD_REQUEST`）：请求参数错误、JSON 格式非法、字段类型不匹配、缺少上传文件，或管理员尝试禁用/降级自己。\n- `40100`（HTTP `401` / `UNAUTHORIZED`）：未登录、用户名或密码错误、JWT 已",
@@ -6272,8 +6314,8 @@
         },
         {
           "index": 2,
-          "chunkId": 1216,
-          "documentId": 64,
+          "chunkId": 1314,
+          "documentId": 97,
           "docTitle": "13-DocPilot错误码与限流规范.md",
           "sectionPath": "DocPilot 错误码与限流规范 > 2. 业务错误码清单",
           "snippet": "[13-DocPilot错误码与限流规范.md > DocPilot 错误码与限流规范 > 2. 业务错误码清单]\n `PAYLOAD_TOO_LARGE`）：上传文档超过 **20MB** 限制。\n- `42900`（HTTP `429` / `TOO_MANY_REQUESTS`）：触发 Redis 固定窗口限流，提示“请求过于频繁，请稍后再试”。\n- `50000`（HTTP `500` /",
@@ -6282,17 +6324,18 @@
         }
       ],
       "done": {
-        "latencyMs": 932,
+        "latencyMs": 808,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "根据参考资料：\n\n- **42900**（HTTP `429` / `TOO_MANY_REQUESTS`）：触发 Redis 固定窗口限流，提示“请求过于频繁，请稍后再试”[1][2]。\n- **40900**（HTTP `409` / `CONFLICT`）：部门名称重复、用户名已存在、尝试删除仍关联用户或知识库的部门，或修改会导致系统没有启用管理员账号[1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 932,
-      "client_elapsed_ms": 968.72,
+      "latency_ms": 808,
+      "client_elapsed_ms": 845.583,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "13-DocPilot错误码与限流规范.md",
@@ -6408,15 +6451,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-052-b4e5ff9c",
+        "sessionId": "eval-q-052-cfb1d89d",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1217,
-          "documentId": 64,
+          "chunkId": 1315,
+          "documentId": 97,
           "docTitle": "13-DocPilot错误码与限流规范.md",
           "sectionPath": "DocPilot 错误码与限流规范 > 3. 接口限流规则",
           "snippet": "[13-DocPilot错误码与限流规范.md > DocPilot 错误码与限流规范 > 3. 接口限流规则]\nDocPilot 通过 `RateLimitFilter` 在 Redis 中基于固定 **60 秒** 时间窗口执行原子 `INCR` 计数限流：\n\n- 登录接口 `POST /api/auth/login`：按客户端 IP（优先取 `X-Forwarded-For` 第一段）限流，",
@@ -6425,57 +6468,24 @@
         }
       ],
       "done": {
-        "latencyMs": 936,
+        "latencyMs": 599,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "DocPilot 登录接口 `POST /api/auth/login` 默认每分钟限流 **10 次**（按客户端 IP 限流）[1]；问答接口 `POST /api/chat/stream` 默认每分钟限流 **20 次**（优先按已认证用户 ID 限流，未认证时回退 IP）[1]。两者均基于固定 60 秒时间窗口的原子 `INCR` 计数实现[1]。",
+      "answer": "DocPilot 登录接口 `POST /api/auth/login` 默认每分钟限流 **10 次**，问答接口 `POST /api/chat/stream` 默认每分钟限流 **20 次**，两者均基于固定 60 秒时间窗口在 Redis 中原子计数 [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 936,
-      "client_elapsed_ms": 964.33,
+      "latency_ms": 599,
+      "client_elapsed_ms": 646.203,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "13-DocPilot错误码与限流规范.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -6554,15 +6564,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-053-4f4761b0",
+        "sessionId": "eval-q-053-e7d914d3",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1212,
-          "documentId": 63,
+          "chunkId": 1310,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 2. 可插拔文件存储（MinIO 与本地磁盘）",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 2. 可插拔文件存储（MinIO 与本地磁盘）]\nDocPilot 抽象了 `FileStorage` 接口，默认启用 **MinIO 对象存储**（兼容 S3 协议），也可以通过环境变量 `DOCPILOT_STORAGE_TYPE=local` 切回本地磁盘存储。\n\n- `MinioFileStor",
@@ -6571,23 +6581,29 @@
         }
       ],
       "done": {
-        "latencyMs": 966,
+        "latencyMs": 635,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
-      "answer": "根据参考资料，MinIO 的默认配置如下：\n\n- API 端口：`9000` [1]\n- 控制台端口：`9001` [1]\n- 默认 Bucket 名称：`docpilot` [1]",
+      "answer": "根据参考资料，MinIO 的默认端口与 Bucket 配置如下：\n\n- API 端口：`9000` [1]\n- 控制台端口：`9001` [1]\n- 默认 Bucket 名称：`docpilot` [1]",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 966,
-      "client_elapsed_ms": 996.922,
+      "latency_ms": 635,
+      "client_elapsed_ms": 668.78,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "12-DocPilot核心架构与存储设计.md",
       "retrieval_hit": true,
       "event_names": [
         "meta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
+        "delta",
         "delta",
         "delta",
         "delta",
@@ -6653,15 +6669,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-054-255e1c08",
+        "sessionId": "eval-q-054-84895fea",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 3,
-          "chunkId": 1213,
-          "documentId": 63,
+          "chunkId": 1311,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略]\n问答接口 `POST /api/chat/stream` 采用 `pgvector` 向量检索与 `tsvector` 全文检索双路召回，每路默认 Top-20，经 `FULL OUTER JOIN` + RRF（`rrf-k = 60`）融合后取 Top-5。\n\n- 检索",
@@ -6670,17 +6686,18 @@
         }
       ],
       "done": {
-        "latencyMs": 923,
+        "latencyMs": 1006,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "DocPilot 的检索拒答阈值 `min-similarity-threshold` 为 **0.48**，热点问答缓存准入阈值 `cache-min-similarity` 为 **0.55** [3]。缓存准入还需同时满足 `refused=false`、`invalidCitationsRemoved=0`、`unverifiedTokens` 为空 [3]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 923,
-      "client_elapsed_ms": 960.113,
+      "latency_ms": 1006,
+      "client_elapsed_ms": 1035.278,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "12-DocPilot核心架构与存储设计.md",
@@ -6777,15 +6794,15 @@
       ],
       "should_refuse": false,
       "meta": {
-        "sessionId": "eval-q-055-3843a771",
+        "sessionId": "eval-q-055-158215c1",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1218,
-          "documentId": 65,
+          "chunkId": 1316,
+          "documentId": 98,
           "docTitle": "14-DocPilot认证权限与部署指南.md",
           "sectionPath": "DocPilot 认证权限与部署指南 > 1. 认证与 JWT 即时吊销",
           "snippet": "[14-DocPilot认证权限与部署指南.md > DocPilot 认证权限与部署指南 > 1. 认证与 JWT 即时吊销]\n- 登录接口 `POST /api/auth/login` 使用 BCrypt 校验密码；用户名不存在时也会执行一次预计算的假哈希校验，用于缓解耗时枚举攻击。\n- JWT 采用 HS256 签名，密钥长度至少 **32 字节**，默认有效期 **24 小时**，载荷包含",
@@ -6794,17 +6811,18 @@
         }
       ],
       "done": {
-        "latencyMs": 854,
+        "latencyMs": 615,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "answer": "根据参考资料，Redis 中 `docpilot:auth:tv:<userId>` 缓存的 TTL 为 **5 分钟**，禁用或不存在账号存入的哨兵值为 **-1** [1]。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 854,
-      "client_elapsed_ms": 881.565,
+      "latency_ms": 615,
+      "client_elapsed_ms": 661.693,
       "first_hit_rank": 1,
       "reciprocal_rank": 1.0,
       "matched_doc_title": "14-DocPilot认证权限与部署指南.md",
@@ -6868,15 +6886,15 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-056-ed5327f0",
+        "sessionId": "eval-q-056-9a126e59",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1205,
-          "documentId": 62,
+          "chunkId": 1303,
+          "documentId": 95,
           "docTitle": "11-DocPilot简介与技术栈.md",
           "sectionPath": "DocPilot 项目简介与技术栈 > 2. 技术栈选型",
           "snippet": "[11-DocPilot简介与技术栈.md > DocPilot 项目简介与技术栈 > 2. 技术栈选型]\n- **后端核心**：Java 21、Spring Boot 3.3.13、Spring Security + JWT（HS256）、`JdbcTemplate`、Jakarta Validation。\n- **数据库与迁移**：PostgreSQL 16 + `pgvector`（1024",
@@ -6885,24 +6903,24 @@
         }
       ],
       "done": {
-        "latencyMs": 993,
+        "latencyMs": 791,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
-      "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。\n\n参考资料中仅提到 DocPilot 采用“零大型 AI 框架封装”，直接通过 Spring `RestClient` 调用向量接口、通过 JDK 21 `HttpClient` 调用 DeepSeek 流式接口 [1]，但未提及 LangChain 或 Spring AI 的任何版本信息。",
+      "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。\n\n参考资料中仅说明 DocPilot 采用“零大型 AI 框架封装”，直接通过 Spring `RestClient` 调用向量接口、通过 JDK 21 `HttpClient` 调用 DeepSeek 流式接口 [1]，并未提及 LangChain 或 Spring AI 的任何版本信息。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 993,
-      "client_elapsed_ms": 1018.302,
+      "latency_ms": 791,
+      "client_elapsed_ms": 808.814,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
       "retrieval_hit": false,
       "event_names": [
         "meta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -6995,15 +7013,15 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-057-2b9d3989",
+        "sessionId": "eval-q-057-4ee6f4f5",
         "cacheHit": false,
         "refused": false
       },
       "citations": [
         {
           "index": 2,
-          "chunkId": 1218,
-          "documentId": 65,
+          "chunkId": 1316,
+          "documentId": 98,
           "docTitle": "14-DocPilot认证权限与部署指南.md",
           "sectionPath": "DocPilot 认证权限与部署指南 > 1. 认证与 JWT 即时吊销",
           "snippet": "[14-DocPilot认证权限与部署指南.md > DocPilot 认证权限与部署指南 > 1. 认证与 JWT 即时吊销]\n- 登录接口 `POST /api/auth/login` 使用 BCrypt 校验密码；用户名不存在时也会执行一次预计算的假哈希校验，用于缓解耗时枚举攻击。\n- JWT 采用 HS256 签名，密钥长度至少 **32 字节**，默认有效期 **24 小时**，载荷包含",
@@ -7012,8 +7030,8 @@
         },
         {
           "index": 5,
-          "chunkId": 1217,
-          "documentId": 64,
+          "chunkId": 1315,
+          "documentId": 97,
           "docTitle": "13-DocPilot错误码与限流规范.md",
           "sectionPath": "DocPilot 错误码与限流规范 > 3. 接口限流规则",
           "snippet": "[13-DocPilot错误码与限流规范.md > DocPilot 错误码与限流规范 > 3. 接口限流规则]\nDocPilot 通过 `RateLimitFilter` 在 Redis 中基于固定 **60 秒** 时间窗口执行原子 `INCR` 计数限流：\n\n- 登录接口 `POST /api/auth/login`：按客户端 IP（优先取 `X-Forwarded-For` 第一段）限流，",
@@ -7022,30 +7040,24 @@
         }
       ],
       "done": {
-        "latencyMs": 1123,
+        "latencyMs": 921,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
-      "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。\n\n现有参考资料仅涉及登录接口 `POST /api/auth/login` 使用 BCrypt 校验密码、JWT 认证与吊销机制 [2]，以及登录接口的限流规则 [5]，均未提及微信扫码或钉钉 SSO 登录方式。",
+      "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。\n\n参考资料中仅提及登录接口 `POST /api/auth/login` 使用 BCrypt 校验密码，以及 JWT 认证与限流规则 [2][5]，未涉及微信扫码或钉钉 SSO 登录方式。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1123,
-      "client_elapsed_ms": 1153.409,
+      "latency_ms": 921,
+      "client_elapsed_ms": 967.363,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
       "retrieval_hit": false,
       "event_names": [
         "meta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
-        "delta",
         "delta",
         "delta",
         "delta",
@@ -7123,23 +7135,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-058-47126f78",
+        "sessionId": "eval-q-058-ad7650cd",
         "cacheHit": false,
         "refused": false
       },
       "citations": [],
       "done": {
-        "latencyMs": 562,
+        "latencyMs": 478,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 562,
-      "client_elapsed_ms": 610.323,
+      "latency_ms": 478,
+      "client_elapsed_ms": 523.986,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -7175,23 +7188,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-059-813714af",
+        "sessionId": "eval-q-059-cd8b32d5",
         "cacheHit": false,
         "refused": false
       },
       "citations": [],
       "done": {
-        "latencyMs": 1089,
+        "latencyMs": 722,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 1089,
-      "client_elapsed_ms": 1111.727,
+      "latency_ms": 722,
+      "client_elapsed_ms": 766.716,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -7227,23 +7241,24 @@
       "expected_doc_titles": [],
       "should_refuse": true,
       "meta": {
-        "sessionId": "eval-q-060-c2bf2c52",
+        "sessionId": "eval-q-060-96ce2d20",
         "cacheHit": false,
         "refused": false
       },
       "citations": [],
       "done": {
-        "latencyMs": 969,
+        "latencyMs": 795,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
       "refused": false,
       "cache_hit": false,
       "invalid_citations_removed": 0,
       "unverified_tokens": [],
-      "latency_ms": 969,
-      "client_elapsed_ms": 1006.65,
+      "latency_ms": 795,
+      "client_elapsed_ms": 837.946,
       "first_hit_rank": null,
       "reciprocal_rank": 0.0,
       "matched_doc_title": null,
@@ -7281,20 +7296,21 @@
       "cache_hit": true,
       "refused": false,
       "meta": {
-        "sessionId": "eval-cache-q-021-7e89fd96",
+        "sessionId": "eval-cache-q-021-f5270203",
         "cacheHit": true,
         "refused": false
       },
       "done": {
-        "latencyMs": 18,
+        "latencyMs": 35,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1176,
-          "documentId": 52,
+          "chunkId": 1274,
+          "documentId": 85,
           "docTitle": "01-订单中心设计.md",
           "sectionPath": "订单中心设计 > 订单号与查询接口",
           "snippet": "[01-订单中心设计.md > 订单中心设计 > 订单号与查询接口]\n订单号格式为 `ORD-` 加 **8位** 日期和 **8位** 序列号，例如 `ORD-2026122200000001`。订单详情查询接口为 `GET /api/orders/{orderNo}`。该接口默认只返回最近 **90天** 内的订单；查询更早的历史订单时必须额外携带 `includeArchived=true`",
@@ -7302,9 +7318,9 @@
           "endLine": 13
         }
       ],
-      "answer": "订单号格式为 `ORD-` 加 8 位日期和 8 位序列号，即日期和序列号各为 8 位 [1]。",
-      "latency_ms": 18,
-      "client_elapsed_ms": 49.731
+      "answer": "订单号格式为 `ORD-` 加 **8位** 日期和 **8位** 序列号 [1]。",
+      "latency_ms": 35,
+      "client_elapsed_ms": 69.158
     },
     {
       "id": "q-022",
@@ -7313,19 +7329,20 @@
       "cache_hit": false,
       "refused": false,
       "meta": {
-        "sessionId": "eval-cache-q-022-41a89fa5",
+        "sessionId": "eval-cache-q-022-eadd91b7",
         "cacheHit": false,
         "refused": false
       },
       "done": {
-        "latencyMs": 1098,
+        "latencyMs": 1188,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": true
       },
       "citations": [],
       "answer": "未在当前有权访问的知识库中找到相关依据，请补充文档或换个问法。",
-      "latency_ms": 1098,
-      "client_elapsed_ms": 1125.791
+      "latency_ms": 1188,
+      "client_elapsed_ms": 1224.494
     },
     {
       "id": "q-023",
@@ -7334,20 +7351,21 @@
       "cache_hit": true,
       "refused": false,
       "meta": {
-        "sessionId": "eval-cache-q-023-af643d06",
+        "sessionId": "eval-cache-q-023-2a48be30",
         "cacheHit": true,
         "refused": false
       },
       "done": {
-        "latencyMs": 3,
+        "latencyMs": 10,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1180,
-          "documentId": 54,
+          "chunkId": 1278,
+          "documentId": 87,
           "docTitle": "03-错误码手册.md",
           "sectionPath": "错误码手册 > 参数与上传错误",
           "snippet": "[03-错误码手册.md > 错误码手册 > 参数与上传错误]\n错误码 `40023` 表示上传文档超过 **20MB** 大小限制，应检查配置项 `spring.servlet.multipart.max-file-size`，或者压缩文件后重新上传。错误码 `40017` 表示分页参数 `size` 不在 **1到100** 之间。所有 `400xx` 错误都属于请求参数错误，调用方修正参数后",
@@ -7355,9 +7373,9 @@
           "endLine": 5
         }
       ],
-      "answer": "错误码 `40023` 表示上传文档超过 **20MB** 大小限制，应检查配置项 `spring.servlet.multipart.max-file-size`，或者压缩文件后重新上传 [1]。该错误属于 `400xx` 请求参数错误，调用方修正参数后可以重新发起，不进入自动重试 [1]。",
-      "latency_ms": 3,
-      "client_elapsed_ms": 31.384
+      "answer": "错误码 `40023` 表示上传文档超过 **20MB** 大小限制，应检查配置项 `spring.servlet.multipart.max-file-size`，或者压缩文件后重新上传 [1]。该错误属于 `400xx` 请求参数错误，调用方修正参数后可重新发起，不进入自动重试 [1]。",
+      "latency_ms": 10,
+      "client_elapsed_ms": 44.268
     },
     {
       "id": "q-024",
@@ -7366,20 +7384,21 @@
       "cache_hit": true,
       "refused": false,
       "meta": {
-        "sessionId": "eval-cache-q-024-8b1473c2",
+        "sessionId": "eval-cache-q-024-a0718066",
         "cacheHit": true,
         "refused": false
       },
       "done": {
-        "latencyMs": 23,
+        "latencyMs": 15,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "citations": [
         {
           "index": 1,
-          "chunkId": 1183,
-          "documentId": 55,
+          "chunkId": 1281,
+          "documentId": 88,
           "docTitle": "04-RabbitMQ接入规范.md",
           "sectionPath": "RabbitMQ接入规范 > 摄取链路拓扑",
           "snippet": "[04-RabbitMQ接入规范.md > RabbitMQ接入规范 > 摄取链路拓扑]\n文档摄取主交换机为 `doc.ingest.exchange`，类型为 Direct 且设置为 durable；主队列为 `doc.ingest.queue`，使用路由键 `doc.ingest` 绑定到主交换机。死信交换机为 `doc.ingest.dlx`，死信队列为 `doc.ingest.dlq`，死",
@@ -7388,8 +7407,8 @@
         }
       ],
       "answer": "文档摄取主队列 `doc.ingest.queue` 绑定的路由键是 `doc.ingest` [1]。",
-      "latency_ms": 23,
-      "client_elapsed_ms": 51.181
+      "latency_ms": 15,
+      "client_elapsed_ms": 50.141
     },
     {
       "id": "q-025",
@@ -7398,20 +7417,21 @@
       "cache_hit": true,
       "refused": false,
       "meta": {
-        "sessionId": "eval-cache-q-025-248db708",
+        "sessionId": "eval-cache-q-025-196c6963",
         "cacheHit": true,
         "refused": false
       },
       "done": {
-        "latencyMs": 6,
+        "latencyMs": 7,
         "invalidCitationsRemoved": 0,
-        "unverifiedTokens": []
+        "unverifiedTokens": [],
+        "refused": false
       },
       "citations": [
         {
           "index": 3,
-          "chunkId": 1187,
-          "documentId": 56,
+          "chunkId": 1285,
+          "documentId": 89,
           "docTitle": "05-Redis缓存规范.md",
           "sectionPath": "Redis缓存规范 > 低置信答案不准入",
           "snippet": "[05-Redis缓存规范.md > Redis缓存规范 > 低置信答案不准入]\n只有同时满足以下条件才允许写入缓存：不是拒答、被移除的非法引用数为 **0**、未核实关键数字列表为空、最高向量相似度不低于 **0.65**、回答非空。配置项 `docpilot.rag.cache-min-similarity` 的默认值为 **0.65**，`docpilot.rag.cache-ttl-min",
@@ -7420,8 +7440,8 @@
         },
         {
           "index": 1,
-          "chunkId": 1213,
-          "documentId": 63,
+          "chunkId": 1311,
+          "documentId": 96,
           "docTitle": "12-DocPilot核心架构与存储设计.md",
           "sectionPath": "DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略",
           "snippet": "[12-DocPilot核心架构与存储设计.md > DocPilot 核心架构与存储设计 > 3. 混合检索与防幻觉策略]\n问答接口 `POST /api/chat/stream` 采用 `pgvector` 向量检索与 `tsvector` 全文检索双路召回，每路默认 Top-20，经 `FULL OUTER JOIN` + RRF（`rrf-k = 60`）融合后取 Top-5。\n\n- 检索",
@@ -7429,9 +7449,9 @@
           "endLine": 28
         }
       ],
-      "answer": "配置项 `docpilot.rag.cache-min-similarity` 的默认值为 **0.65** [3]。\n\n需注意：参考资料 [1] 中另提到热点问答缓存准入阈值 `cache-min-similarity` 为 **0.55** [1]，与 [3] 的默认值不一致，建议以实际配置文件为准并核对文档版本。",
-      "latency_ms": 6,
-      "client_elapsed_ms": 31.271
+      "answer": "配置项 `docpilot.rag.cache-min-similarity` 的默认值为 **0.65** [3]。\n\n需要注意，参考资料中存在不一致：另一处资料提到热点问答缓存准入阈值 `cache-min-similarity` 为 **0.55** [1]。两处数值冲突，建议以实际配置文件或最新规范为准。",
+      "latency_ms": 7,
+      "client_elapsed_ms": 53.078
     }
   ]
 }
